@@ -1,4 +1,16 @@
 {
+  "barcelona-city-tour": {
+    "published_at": "2026-12-02T18:31:34Z",
+    "description": "A practical route through Barcelona covering Sagrada Familia, Gothic Quarter, and Park Guell, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "Antonio_Cansino / Pixabay",
+    "word_count": 438
+  },
+  "carry-on-packing": {
+    "published_at": "2026-12-02T18:31:36Z",
+    "description": "A practical guide to carry-on packing, packing cubes, and travel capsule wardrobe with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+    "photo_credit": "BroMusadeq / Pixabay",
+    "word_count": 390
+  },
   "florence-3-days": {
     "published_at": "2026-12-02T10:59:46Z",
     "description": "A practical route through Florence covering Uffizi Gallery, Duomo, and Oltrarno, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -16,6 +28,12 @@
     "description": "A practical route through Lisbon and Sintra covering Lisbon, Sintra, and Alfama, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "",
     "word_count": 438
+  },
+  "nyc-48-hours": {
+    "published_at": "2026-12-02T18:31:34Z",
+    "description": "A practical route through New York City covering Manhattan, Central Park, and Brooklyn Bridge, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "JoshuaWoroniecki / Pixabay",
+    "word_count": 442
   },
   "rome-5-days": {
     "published_at": "2026-12-02T10:59:46Z",

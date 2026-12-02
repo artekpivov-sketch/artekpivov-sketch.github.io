@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-02T17:50:15Z",
+  "generated_at": "2026-12-02T18:31:36Z",
   "guides": [
+    {
+      "id": "carry-on-packing",
+      "board_slug": "travel-tips",
+      "destination": "Anywhere",
+      "title": "How to Pack for a 10-Day Trip in One Carry-On",
+      "description": "A practical guide to carry-on packing, packing cubes, and travel capsule wardrobe with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-02T18:31:36Z",
+      "word_count": 390,
+      "photo_credit": "BroMusadeq / Pixabay",
+      "pin_path": "assets/pins/carry-on-packing.jpg",
+      "pin_bytes": 178425
+    },
+    {
+      "id": "nyc-48-hours",
+      "board_slug": "city-tours",
+      "destination": "New York City",
+      "title": "New York City in 48 Hours: A First-Timer's Walking Route",
+      "description": "A practical route through New York City covering Manhattan, Central Park, and Brooklyn Bridge, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-02T18:31:34Z",
+      "word_count": 442,
+      "photo_credit": "JoshuaWoroniecki / Pixabay",
+      "pin_path": "assets/pins/nyc-48-hours.jpg",
+      "pin_bytes": 249518
+    },
+    {
+      "id": "barcelona-city-tour",
+      "board_slug": "city-tours",
+      "destination": "Barcelona",
+      "title": "Barcelona City Tour: Gothic Streets and Gaudi Icons",
+      "description": "A practical route through Barcelona covering Sagrada Familia, Gothic Quarter, and Park Guell, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-02T18:31:34Z",
+      "word_count": 438,
+      "photo_credit": "Antonio_Cansino / Pixabay",
+      "pin_path": "assets/pins/barcelona-city-tour.jpg",
+      "pin_bytes": 214713
+    },
     {
       "id": "swiss-alps-train",
       "board_slug": "europe",
