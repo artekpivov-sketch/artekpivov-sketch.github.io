@@ -5,11 +5,29 @@
     "photo_credit": "",
     "word_count": 434
   },
+  "kyoto-4-days": {
+    "published_at": "2026-12-02T17:50:15Z",
+    "description": "A practical route through Kyoto covering Fushimi Inari, Arashiyama, and Gion, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "",
+    "word_count": 434
+  },
+  "lisbon-sintra-5-days": {
+    "published_at": "2026-12-02T17:50:15Z",
+    "description": "A practical route through Lisbon and Sintra covering Lisbon, Sintra, and Alfama, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "",
+    "word_count": 438
+  },
   "rome-5-days": {
     "published_at": "2026-12-02T10:59:46Z",
     "description": "A practical route through Rome covering Colosseum, Roman Forum, and Trastevere, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "",
     "word_count": 434
+  },
+  "swiss-alps-train": {
+    "published_at": "2026-12-02T17:50:15Z",
+    "description": "A practical route through Swiss Alps covering Interlaken, Jungfrau, and Glacier Express, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "",
+    "word_count": 437
   },
   "tokyo-first-timer": {
     "published_at": "2026-12-02T10:59:46Z",

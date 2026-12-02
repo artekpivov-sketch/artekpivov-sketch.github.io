@@ -5,10 +5,20 @@
     <link>https://artekpivov-sketch.github.io/index.html#board-japan</link>
     <description>New Japan travel routes, day-by-day guides, and practical tips.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:59:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:50:15 GMT</lastBuildDate>
     <generator>Roam &amp; Reason static travel feed builder</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>Kyoto in 4 Days: Temples, Tea Houses, and Arashiyama Bamboo</title>
+      <description>A practical route through Kyoto covering Fushimi Inari, Arashiyama, and Gion, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/kyoto-4-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/kyoto-4-days.html</guid>
+      <pubDate>Wed, 02 Dec 2026 17:50:15 GMT</pubDate>
+      <category>Japan</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/kyoto-4-days.jpg" type="image/jpeg" length="86444" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/kyoto-4-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>Tokyo for First-Timers: Shrines, Ramen, and Neon Nights</title>
       <description>A practical route through Tokyo covering Senso-ji, Shibuya, and ramen, plus where to stay, what to eat, and which tickets to book ahead.</description>

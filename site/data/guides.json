@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-02T10:59:46Z",
+  "generated_at": "2026-12-02T17:50:15Z",
   "guides": [
+    {
+      "id": "swiss-alps-train",
+      "board_slug": "europe",
+      "destination": "Swiss Alps",
+      "title": "Swiss Alps by Train: A 6-Day Scenic Rail Route",
+      "description": "A practical route through Swiss Alps covering Interlaken, Jungfrau, and Glacier Express, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-02T17:50:15Z",
+      "word_count": 437,
+      "photo_credit": "",
+      "pin_path": "assets/pins/swiss-alps-train.jpg",
+      "pin_bytes": 85730
+    },
+    {
+      "id": "lisbon-sintra-5-days",
+      "board_slug": "europe",
+      "destination": "Lisbon and Sintra",
+      "title": "Lisbon and Sintra: A 5-Day Coastal Escape",
+      "description": "A practical route through Lisbon and Sintra covering Lisbon, Sintra, and Alfama, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-02T17:50:15Z",
+      "word_count": 438,
+      "photo_credit": "",
+      "pin_path": "assets/pins/lisbon-sintra-5-days.jpg",
+      "pin_bytes": 82166
+    },
+    {
+      "id": "kyoto-4-days",
+      "board_slug": "japan",
+      "destination": "Kyoto",
+      "title": "Kyoto in 4 Days: Temples, Tea Houses, and Arashiyama Bamboo",
+      "description": "A practical route through Kyoto covering Fushimi Inari, Arashiyama, and Gion, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-02T17:50:15Z",
+      "word_count": 434,
+      "photo_credit": "",
+      "pin_path": "assets/pins/kyoto-4-days.jpg",
+      "pin_bytes": 86444
+    },
     {
       "id": "tokyo-first-timer",
       "board_slug": "japan",
