@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-02T10:59:46Z",
+  "guides": [
+    {
+      "id": "tokyo-first-timer",
+      "board_slug": "japan",
+      "destination": "Tokyo",
+      "title": "Tokyo for First-Timers: Shrines, Ramen, and Neon Nights",
+      "description": "A practical route through Tokyo covering Senso-ji, Shibuya, and ramen, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-02T10:59:46Z",
+      "word_count": 432,
+      "photo_credit": "",
+      "pin_path": "assets/pins/tokyo-first-timer.jpg",
+      "pin_bytes": 83893
+    },
+    {
+      "id": "rome-5-days",
+      "board_slug": "italy",
+      "destination": "Rome",
+      "title": "5 Days in Rome: Ancient Ruins, Trastevere Nights, and the Best Gelato",
+      "description": "A practical route through Rome covering Colosseum, Roman Forum, and Trastevere, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-02T10:59:46Z",
+      "word_count": 434,
+      "photo_credit": "",
+      "pin_path": "assets/pins/rome-5-days.jpg",
+      "pin_bytes": 100322
+    },
+    {
+      "id": "florence-3-days",
+      "board_slug": "italy",
+      "destination": "Florence",
+      "title": "Florence in 3 Days: Renaissance Art and Tuscan Sunsets",
+      "description": "A practical route through Florence covering Uffizi Gallery, Duomo, and Oltrarno, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-02T10:59:46Z",
+      "word_count": 434,
+      "photo_credit": "",
+      "pin_path": "assets/pins/florence-3-days.jpg",
+      "pin_bytes": 89383
+    }
+  ]
+}

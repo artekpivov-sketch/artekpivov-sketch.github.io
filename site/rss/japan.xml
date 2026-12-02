@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Roam &amp; Reason Travel Guides — Japan</title>
+    <link>https://artekpivov-sketch.github.io/index.html#board-japan</link>
+    <description>New Japan travel routes, day-by-day guides, and practical tips.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 02 Dec 2026 10:59:46 GMT</lastBuildDate>
+    <generator>Roam &amp; Reason static travel feed builder</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <ttl>1440</ttl>
+    <item>
+      <title>Tokyo for First-Timers: Shrines, Ramen, and Neon Nights</title>
+      <description>A practical route through Tokyo covering Senso-ji, Shibuya, and ramen, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/tokyo-first-timer.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/tokyo-first-timer.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:59:46 GMT</pubDate>
+      <category>Japan</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/tokyo-first-timer.jpg" type="image/jpeg" length="83893" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/tokyo-first-timer.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+  </channel>
+</rss>

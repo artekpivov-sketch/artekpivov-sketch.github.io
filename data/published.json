@@ -1,0 +1,20 @@
+{
+  "florence-3-days": {
+    "published_at": "2026-12-02T10:59:46Z",
+    "description": "A practical route through Florence covering Uffizi Gallery, Duomo, and Oltrarno, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "",
+    "word_count": 434
+  },
+  "rome-5-days": {
+    "published_at": "2026-12-02T10:59:46Z",
+    "description": "A practical route through Rome covering Colosseum, Roman Forum, and Trastevere, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "",
+    "word_count": 434
+  },
+  "tokyo-first-timer": {
+    "published_at": "2026-12-02T10:59:46Z",
+    "description": "A practical route through Tokyo covering Senso-ji, Shibuya, and ramen, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "",
+    "word_count": 432
+  }
+}

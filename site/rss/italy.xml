@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Roam &amp; Reason Travel Guides — Italy</title>
+    <link>https://artekpivov-sketch.github.io/index.html#board-italy</link>
+    <description>New Italy travel routes, day-by-day guides, and practical tips.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 02 Dec 2026 10:59:46 GMT</lastBuildDate>
+    <generator>Roam &amp; Reason static travel feed builder</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <ttl>1440</ttl>
+    <item>
+      <title>5 Days in Rome: Ancient Ruins, Trastevere Nights, and the Best Gelato</title>
+      <description>A practical route through Rome covering Colosseum, Roman Forum, and Trastevere, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/rome-5-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/rome-5-days.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:59:46 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/rome-5-days.jpg" type="image/jpeg" length="100322" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/rome-5-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Florence in 3 Days: Renaissance Art and Tuscan Sunsets</title>
+      <description>A practical route through Florence covering Uffizi Gallery, Duomo, and Oltrarno, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/florence-3-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/florence-3-days.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:59:46 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/florence-3-days.jpg" type="image/jpeg" length="89383" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/florence-3-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+  </channel>
+</rss>
