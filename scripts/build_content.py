@@ -635,21 +635,56 @@ def _gradient_background(topic: dict) -> Image.Image:
     return Image.alpha_composite(background.convert("RGBA"), decor)
 
 
-def _pexels_background(topic: dict) -> tuple[Image.Image, str] | None:
-    api_key = os.getenv("PEXELS_API_KEY", "").strip()
-    if not api_key:
-        return None
-
+def _photo_query(topic: dict) -> str:
     query = topic["destination"].strip()
     if query.lower() in {"", "anywhere"}:
         keywords = keywords_of(topic)
         query = keywords[0] if keywords else "travel"
+    return query
+
+
+def _credit_label(credit: str) -> str:
+    credit = str(credit or "").strip()
+    if not credit:
+        return ""
+    if " / " in credit or credit in {"Pexels", "Unsplash", "Pixabay"}:
+        return credit
+    return f"{credit} / Pexels"
+
+
+def _download_photo(url: str, provider: str, topic_id: str) -> Image.Image | None:
+    try:
+        image_response = requests.get(url, timeout=60)
+        image_response.raise_for_status()
+        image = Image.open(io.BytesIO(image_response.content))
+        image.load()
+    except (requests.RequestException, OSError, ValueError) as exc:
+        print(f"[pin] {provider} download failed for {topic_id}: {exc}", flush=True)
+        return None
+    if image.width < 600 or image.height < 900:
+        return None
+    return ImageOps.fit(
+        image.convert("RGB"),
+        (PIN_W, PIN_H),
+        method=Image.Resampling.LANCZOS,
+    )
+
+
+def _provider_credit(name: object, provider: str) -> str:
+    name = str(name or "").strip()
+    return f"{name} / {provider}" if name else provider
+
+
+def _pexels_photo(topic: dict) -> tuple[Image.Image, str] | None:
+    api_key = os.getenv("PEXELS_API_KEY", "").strip()
+    if not api_key:
+        return None
 
     try:
         response = requests.get(
             "https://api.pexels.com/v1/search",
             headers={"Authorization": api_key},
-            params={"query": query, "orientation": "portrait", "per_page": 5, "size": "large"},
+            params={"query": _photo_query(topic), "orientation": "portrait", "per_page": 5, "size": "large"},
             timeout=40,
         )
         response.raise_for_status()
@@ -666,27 +701,95 @@ def _pexels_background(topic: dict) -> tuple[Image.Image, str] | None:
             url = src.get(key)
             if not url:
                 continue
-            try:
-                image_response = requests.get(url, timeout=60)
-                image_response.raise_for_status()
-                image = Image.open(io.BytesIO(image_response.content))
-                image.load()
-            except (requests.RequestException, OSError, ValueError) as exc:
-                print(f"[pin] Pexels download failed for {topic['id']}: {exc}", flush=True)
-                continue
-            if image.width < 600 or image.height < 900:
-                continue
-            fitted = ImageOps.fit(
-                image.convert("RGB"),
-                (PIN_W, PIN_H),
-                method=Image.Resampling.LANCZOS,
-            )
-            return fitted, str(photo.get("photographer") or "")
+            fitted = _download_photo(url, "Pexels", topic["id"])
+            if fitted:
+                print(f"[pin] using Pexels photo for {topic['id']}", flush=True)
+                return fitted, _provider_credit(photo.get("photographer"), "Pexels")
+    return None
+
+
+def _unsplash_photo(topic: dict) -> tuple[Image.Image, str] | None:
+    access_key = os.getenv("UNSPLASH_ACCESS_KEY", "").strip()
+    if not access_key:
+        return None
+
+    try:
+        response = requests.get(
+            "https://api.unsplash.com/search/photos",
+            headers={
+                "Authorization": f"Client-ID {access_key}",
+                "Accept-Version": "v1",
+            },
+            params={"query": _photo_query(topic), "orientation": "portrait", "per_page": 5},
+            timeout=40,
+        )
+        response.raise_for_status()
+        results = response.json().get("results") or []
+    except (requests.RequestException, ValueError) as exc:
+        print(f"[pin] Unsplash search failed for {topic['id']}: {exc}", flush=True)
+        return None
+
+    for photo in results:
+        if not isinstance(photo, dict):
+            continue
+        url = (photo.get("urls") or {}).get("regular")
+        if not url:
+            continue
+        fitted = _download_photo(url, "Unsplash", topic["id"])
+        if fitted:
+            print(f"[pin] using Unsplash photo for {topic['id']}", flush=True)
+            user = photo.get("user") or {}
+            return fitted, _provider_credit(user.get("name"), "Unsplash")
+    return None
+
+
+def _pixabay_photo(topic: dict) -> tuple[Image.Image, str] | None:
+    api_key = os.getenv("PIXABAY_API_KEY", "").strip()
+    if not api_key:
+        return None
+
+    try:
+        response = requests.get(
+            "https://pixabay.com/api/",
+            params={
+                "key": api_key,
+                "q": _photo_query(topic),
+                "image_type": "photo",
+                "orientation": "vertical",
+                "per_page": 5,
+                "safesearch": "true",
+            },
+            timeout=40,
+        )
+        response.raise_for_status()
+        hits = response.json().get("hits") or []
+    except (requests.RequestException, ValueError) as exc:
+        print(f"[pin] Pixabay search failed for {topic['id']}: {exc}", flush=True)
+        return None
+
+    for photo in hits:
+        if not isinstance(photo, dict):
+            continue
+        url = photo.get("largeImageURL") or photo.get("webformatURL")
+        if not url:
+            continue
+        fitted = _download_photo(url, "Pixabay", topic["id"])
+        if fitted:
+            print(f"[pin] using Pixabay photo for {topic['id']}", flush=True)
+            return fitted, _provider_credit(photo.get("user"), "Pixabay")
+    return None
+
+
+def _photo_background(topic: dict) -> tuple[Image.Image, str] | None:
+    for provider in (_pexels_photo, _unsplash_photo, _pixabay_photo):
+        photo = provider(topic)
+        if photo:
+            return photo
     return None
 
 
 def _pin_background(topic: dict) -> tuple[Image.Image, str]:
-    photo = _pexels_background(topic)
+    photo = _photo_background(topic)
     if photo:
         background, credit = photo
         background = background.convert("RGBA")
@@ -775,7 +878,7 @@ def generate_pin(topic: dict, cfg: dict, pin_path: Path) -> str:
         credit_font = _font(17, bold=False)
         draw.text(
             (72, 1428),
-            f"PHOTO: {credit.upper()} / PEXELS",
+            f"PHOTO: {_credit_label(credit).upper()}",
             font=credit_font,
             fill=(255, 255, 255, 205),
         )
@@ -972,7 +1075,7 @@ def render_guide(
 
     credit = meta.get("photo_credit") or ""
     credit_html = (
-        f'<p class="photo-credit">Photo: {esc(credit)} / Pexels</p>' if credit else ""
+        f'<p class="photo-credit">Photo: {esc(_credit_label(credit))}</p>' if credit else ""
     )
     if topic["destination"].strip().lower() == "anywhere":
         eyebrow = board
