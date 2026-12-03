@@ -58,6 +58,16 @@ BOARD_PALETTES = {
 PIN_W, PIN_H = 1000, 1500
 WORD_MIN, WORD_MAX = 350, 500
 
+TRAVELPAYOUTS_DRIVE = """<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrldtp.cc/NjEwODUz.js?t=610853';
+      document.head.appendChild(script);
+  })();
+</script>"""
+
 
 def base_url(cfg: dict) -> str:
     return str(cfg["base_url"]).rstrip("/")
@@ -971,7 +981,8 @@ def page_shell(
 {og_image_tags}<meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="{esc(page_title)}"/>
 <meta name="twitter:description" content="{esc(description)}"/>
-{extra_head}{json_ld_tag}</head>
+{extra_head}{json_ld_tag}{TRAVELPAYOUTS_DRIVE}
+</head>
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
