@@ -1,4 +1,10 @@
 {
+  "amalfi-coast-4-days": {
+    "published_at": "2026-12-03T13:02:18Z",
+    "description": "A practical route through Amalfi Coast covering Amalfi Coast itinerary, Positano travel guide, and Capri boat tour, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "Anemone123 / Pixabay",
+    "word_count": 447
+  },
   "barcelona-city-tour": {
     "published_at": "2026-12-02T18:31:34Z",
     "description": "A practical route through Barcelona covering Sagrada Familia, Gothic Quarter, and Park Guell, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -29,6 +35,12 @@
     "photo_credit": "",
     "word_count": 438
   },
+  "milan-2-days": {
+    "published_at": "2026-12-03T13:02:18Z",
+    "description": "A practical route through Milan Italy covering Milan itinerary, Duomo di Milano tickets, and Last Supper Milan, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "photophonico / Pixabay",
+    "word_count": 447
+  },
   "nyc-48-hours": {
     "published_at": "2026-12-02T18:31:34Z",
     "description": "A practical route through New York City covering Manhattan, Central Park, and Brooklyn Bridge, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -58,5 +70,11 @@
     "description": "A practical guide to travel budget, cheap flights, and budget hotels with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
     "photo_credit": "462634 / Pixabay",
     "word_count": 388
+  },
+  "venice-3-days": {
+    "published_at": "2026-12-03T13:02:17Z",
+    "description": "A practical route through Venice Italy covering Venice itinerary, St Marks Basilica tickets, and Murano Burano, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "MartinaFliegerova / Pixabay",
+    "word_count": 445
   }
 }

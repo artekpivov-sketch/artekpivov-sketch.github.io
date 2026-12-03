@@ -5,10 +5,40 @@
     <link>https://artekpivov-sketch.github.io/index.html</link>
     <description>Practical, self-guided travel routes with clear plans, local tips, and packing checklists.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:26:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:02:18 GMT</lastBuildDate>
     <generator>Roam &amp; Reason static travel feed builder</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>Milan in 48 Hours: Duomo Rooftop, Last Supper, and Navigli</title>
+      <description>A practical route through Milan Italy covering Milan itinerary, Duomo di Milano tickets, and Last Supper Milan, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/milan-2-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/milan-2-days.html</guid>
+      <pubDate>Thu, 03 Dec 2026 13:02:18 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/milan-2-days.jpg" type="image/jpeg" length="329663" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/milan-2-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Amalfi Coast 4-Day Itinerary: Positano, Ravello, and Capri</title>
+      <description>A practical route through Amalfi Coast covering Amalfi Coast itinerary, Positano travel guide, and Capri boat tour, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/amalfi-coast-4-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/amalfi-coast-4-days.html</guid>
+      <pubDate>Thu, 03 Dec 2026 13:02:18 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/amalfi-coast-4-days.jpg" type="image/jpeg" length="293849" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/amalfi-coast-4-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Venice in 3 Days: Canals, Murano Glass, and St. Mark's Basilica</title>
+      <description>A practical route through Venice Italy covering Venice itinerary, St Marks Basilica tickets, and Murano Burano, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/venice-3-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/venice-3-days.html</guid>
+      <pubDate>Thu, 03 Dec 2026 13:02:17 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/venice-3-days.jpg" type="image/jpeg" length="222276" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/venice-3-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>Travel Budget Tips: Save on Flights, Food, and Hotels</title>
       <description>A practical guide to travel budget, cheap flights, and budget hotels with money-saving steps, a daily budget routine, and a simple pre-trip checklist.</description>

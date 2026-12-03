@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-03T12:26:18Z",
+  "generated_at": "2026-12-03T13:02:18Z",
   "guides": [
+    {
+      "id": "milan-2-days",
+      "board_slug": "italy",
+      "destination": "Milan Italy",
+      "title": "Milan in 48 Hours: Duomo Rooftop, Last Supper, and Navigli",
+      "description": "A practical route through Milan Italy covering Milan itinerary, Duomo di Milano tickets, and Last Supper Milan, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-03T13:02:18Z",
+      "word_count": 447,
+      "photo_credit": "photophonico / Pixabay",
+      "pin_path": "assets/pins/milan-2-days.jpg",
+      "pin_bytes": 329663
+    },
+    {
+      "id": "amalfi-coast-4-days",
+      "board_slug": "italy",
+      "destination": "Amalfi Coast",
+      "title": "Amalfi Coast 4-Day Itinerary: Positano, Ravello, and Capri",
+      "description": "A practical route through Amalfi Coast covering Amalfi Coast itinerary, Positano travel guide, and Capri boat tour, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-03T13:02:18Z",
+      "word_count": 447,
+      "photo_credit": "Anemone123 / Pixabay",
+      "pin_path": "assets/pins/amalfi-coast-4-days.jpg",
+      "pin_bytes": 293849
+    },
+    {
+      "id": "venice-3-days",
+      "board_slug": "italy",
+      "destination": "Venice Italy",
+      "title": "Venice in 3 Days: Canals, Murano Glass, and St. Mark's Basilica",
+      "description": "A practical route through Venice Italy covering Venice itinerary, St Marks Basilica tickets, and Murano Burano, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-03T13:02:17Z",
+      "word_count": 445,
+      "photo_credit": "MartinaFliegerova / Pixabay",
+      "pin_path": "assets/pins/venice-3-days.jpg",
+      "pin_bytes": 222276
+    },
     {
       "id": "travel-budget-tips",
       "board_slug": "travel-tips",
