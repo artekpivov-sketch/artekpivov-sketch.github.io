@@ -5,10 +5,40 @@
     <link>https://artekpivov-sketch.github.io/index.html</link>
     <description>Practical, self-guided travel routes with clear plans, local tips, and packing checklists.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:02:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:43:22 GMT</lastBuildDate>
     <generator>Roam &amp; Reason static travel feed builder</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>Naples &amp; Pompeii Day Trip: Ancient Ruins and Authentic Pizza</title>
+      <description>A practical route through Pompeii Italy covering Pompeii tickets, Naples day trip, and Mount Vesuvius tour, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/naples-pompeii-trip.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/naples-pompeii-trip.html</guid>
+      <pubDate>Fri, 04 Dec 2026 06:43:22 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/naples-pompeii-trip.jpg" type="image/jpeg" length="283320" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/naples-pompeii-trip.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Vatican Museums &amp; Sistine Chapel: Smart Timing Guide for 2027</title>
+      <description>A practical route through Vatican Rome covering Vatican Museums tickets, Sistine Chapel tips, and skip the line Rome, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/rome-vatican-guide.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/rome-vatican-guide.html</guid>
+      <pubDate>Fri, 04 Dec 2026 06:43:21 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/rome-vatican-guide.jpg" type="image/jpeg" length="227559" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/rome-vatican-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Cinque Terre 2-Day Route: Best Trails, Trains, and Sunset Villages</title>
+      <description>A practical route through Cinque Terre covering Cinque Terre itinerary, Vernazza Manarola, and Italy coastal villages, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/cinque-terre-guide.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/cinque-terre-guide.html</guid>
+      <pubDate>Fri, 04 Dec 2026 06:43:21 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/cinque-terre-guide.jpg" type="image/jpeg" length="358929" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/cinque-terre-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>Milan in 48 Hours: Duomo Rooftop, Last Supper, and Navigli</title>
       <description>A practical route through Milan Italy covering Milan itinerary, Duomo di Milano tickets, and Last Supper Milan, plus where to stay, what to eat, and which tickets to book ahead.</description>

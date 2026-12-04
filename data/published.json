@@ -17,6 +17,12 @@
     "photo_credit": "BroMusadeq / Pixabay",
     "word_count": 390
   },
+  "cinque-terre-guide": {
+    "published_at": "2026-12-04T06:43:21Z",
+    "description": "A practical route through Cinque Terre covering Cinque Terre itinerary, Vernazza Manarola, and Italy coastal villages, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "djedj / Pixabay",
+    "word_count": 445
+  },
   "florence-3-days": {
     "published_at": "2026-12-02T10:59:46Z",
     "description": "A practical route through Florence covering Uffizi Gallery, Duomo, and Oltrarno, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -41,6 +47,12 @@
     "photo_credit": "photophonico / Pixabay",
     "word_count": 447
   },
+  "naples-pompeii-trip": {
+    "published_at": "2026-12-04T06:43:22Z",
+    "description": "A practical route through Pompeii Italy covering Pompeii tickets, Naples day trip, and Mount Vesuvius tour, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "SCAPIN / Pixabay",
+    "word_count": 445
+  },
   "nyc-48-hours": {
     "published_at": "2026-12-02T18:31:34Z",
     "description": "A practical route through New York City covering Manhattan, Central Park, and Brooklyn Bridge, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -52,6 +64,12 @@
     "description": "A practical route through Rome covering Colosseum, Roman Forum, and Trastevere, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "",
     "word_count": 434
+  },
+  "rome-vatican-guide": {
+    "published_at": "2026-12-04T06:43:21Z",
+    "description": "A practical route through Vatican Rome covering Vatican Museums tickets, Sistine Chapel tips, and skip the line Rome, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "JerOme82 / Pixabay",
+    "word_count": 449
   },
   "swiss-alps-train": {
     "published_at": "2026-12-02T17:50:15Z",

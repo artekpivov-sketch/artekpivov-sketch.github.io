@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-03T13:02:18Z",
+  "generated_at": "2026-12-04T06:43:22Z",
   "guides": [
+    {
+      "id": "naples-pompeii-trip",
+      "board_slug": "italy",
+      "destination": "Pompeii Italy",
+      "title": "Naples & Pompeii Day Trip: Ancient Ruins and Authentic Pizza",
+      "description": "A practical route through Pompeii Italy covering Pompeii tickets, Naples day trip, and Mount Vesuvius tour, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-04T06:43:22Z",
+      "word_count": 445,
+      "photo_credit": "SCAPIN / Pixabay",
+      "pin_path": "assets/pins/naples-pompeii-trip.jpg",
+      "pin_bytes": 283320
+    },
+    {
+      "id": "rome-vatican-guide",
+      "board_slug": "italy",
+      "destination": "Vatican Rome",
+      "title": "Vatican Museums & Sistine Chapel: Smart Timing Guide for 2027",
+      "description": "A practical route through Vatican Rome covering Vatican Museums tickets, Sistine Chapel tips, and skip the line Rome, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-04T06:43:21Z",
+      "word_count": 449,
+      "photo_credit": "JerOme82 / Pixabay",
+      "pin_path": "assets/pins/rome-vatican-guide.jpg",
+      "pin_bytes": 227559
+    },
+    {
+      "id": "cinque-terre-guide",
+      "board_slug": "italy",
+      "destination": "Cinque Terre",
+      "title": "Cinque Terre 2-Day Route: Best Trails, Trains, and Sunset Villages",
+      "description": "A practical route through Cinque Terre covering Cinque Terre itinerary, Vernazza Manarola, and Italy coastal villages, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-04T06:43:21Z",
+      "word_count": 445,
+      "photo_credit": "djedj / Pixabay",
+      "pin_path": "assets/pins/cinque-terre-guide.jpg",
+      "pin_bytes": 358929
+    },
     {
       "id": "milan-2-days",
       "board_slug": "italy",
