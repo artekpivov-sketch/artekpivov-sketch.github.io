@@ -5,10 +5,20 @@
     <link>https://artekpivov-sketch.github.io/index.html#board-italy</link>
     <description>New Italy travel routes, day-by-day guides, and practical tips.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:43:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:43:54 GMT</lastBuildDate>
     <generator>Roam &amp; Reason static travel feed builder</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>Lake Como Weekend Guide: Bellagio, Varenna, and Villa Gardens</title>
+      <description>A practical route through Lake Como covering Lake Como itinerary, Bellagio ferry, and Varenna Italy, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/lake-como-weekend.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/lake-como-weekend.html</guid>
+      <pubDate>Sat, 05 Dec 2026 15:43:52 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/lake-como-weekend.jpg" type="image/jpeg" length="285171" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/lake-como-weekend.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>Naples &amp; Pompeii Day Trip: Ancient Ruins and Authentic Pizza</title>
       <description>A practical route through Pompeii Italy covering Pompeii tickets, Naples day trip, and Mount Vesuvius tour, plus where to stay, what to eat, and which tickets to book ahead.</description>

@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-04T06:43:22Z",
+  "generated_at": "2026-12-05T15:43:54Z",
   "guides": [
+    {
+      "id": "tokyo-hidden-gems",
+      "board_slug": "japan",
+      "destination": "Tokyo Japan",
+      "title": "Tokyo Beyond Shibuya: 7 Quiet Neighborhoods and Local Cafes",
+      "description": "A practical route through Tokyo Japan covering Tokyo hidden gems, Yanaka Shimokitazawa, and Japan travel tips, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-05T15:43:54Z",
+      "word_count": 445,
+      "photo_credit": "phgvu307 / Pixabay",
+      "pin_path": "assets/pins/tokyo-hidden-gems.jpg",
+      "pin_bytes": 195655
+    },
+    {
+      "id": "osaka-3-days",
+      "board_slug": "japan",
+      "destination": "Osaka Japan",
+      "title": "Osaka in 3 Days: Dotonbori Street Food, Castle, and Nara Day Trip",
+      "description": "A practical route through Osaka Japan covering Osaka itinerary, Dotonbori food guide, and Osaka Castle, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-05T15:43:53Z",
+      "word_count": 443,
+      "photo_credit": "devinedsel / Pixabay",
+      "pin_path": "assets/pins/osaka-3-days.jpg",
+      "pin_bytes": 263645
+    },
+    {
+      "id": "lake-como-weekend",
+      "board_slug": "italy",
+      "destination": "Lake Como",
+      "title": "Lake Como Weekend Guide: Bellagio, Varenna, and Villa Gardens",
+      "description": "A practical route through Lake Como covering Lake Como itinerary, Bellagio ferry, and Varenna Italy, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-05T15:43:52Z",
+      "word_count": 443,
+      "photo_credit": "GPoulsen / Pixabay",
+      "pin_path": "assets/pins/lake-como-weekend.jpg",
+      "pin_bytes": 285171
+    },
     {
       "id": "naples-pompeii-trip",
       "board_slug": "italy",
