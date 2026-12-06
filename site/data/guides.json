@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-05T15:43:54Z",
+  "generated_at": "2026-12-06T15:46:03Z",
   "guides": [
+    {
+      "id": "japan-cherry-blossom",
+      "board_slug": "japan",
+      "destination": "Kyoto Sakura",
+      "title": "Japan Cherry Blossom Route 2027: Tokyo, Kyoto, and Kanazawa",
+      "description": "A practical route through Kyoto Sakura covering Japan sakura 2027, cherry blossom itinerary, and Kyoto spring travel, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-06T15:46:03Z",
+      "word_count": 447,
+      "photo_credit": "ChiemSeherin / Pixabay",
+      "pin_path": "assets/pins/japan-cherry-blossom.jpg",
+      "pin_bytes": 404614
+    },
+    {
+      "id": "hiroshima-miyajima",
+      "board_slug": "japan",
+      "destination": "Miyajima Japan",
+      "title": "Hiroshima & Miyajima 2-Day Guide: Floating Torii Gate and Peace Park",
+      "description": "A practical route through Miyajima Japan covering Hiroshima itinerary, Miyajima Island, and Itsukushima Shrine, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-06T15:46:03Z",
+      "word_count": 441,
+      "photo_credit": "MAK0T0 / Pixabay",
+      "pin_path": "assets/pins/hiroshima-miyajima.jpg",
+      "pin_bytes": 321401
+    },
+    {
+      "id": "mount-fuji-day-trip",
+      "board_slug": "japan",
+      "destination": "Mount Fuji",
+      "title": "Mount Fuji Day Trip from Tokyo: Lake Kawaguchiko & Best Photo Spots",
+      "description": "A practical route through Mount Fuji covering Mount Fuji day trip, Kawaguchiko guide, and Chureito Pagoda, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-06T15:46:02Z",
+      "word_count": 445,
+      "photo_credit": "oadtz / Pixabay",
+      "pin_path": "assets/pins/mount-fuji-day-trip.jpg",
+      "pin_bytes": 267374
+    },
     {
       "id": "tokyo-hidden-gems",
       "board_slug": "japan",

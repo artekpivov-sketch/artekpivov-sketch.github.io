@@ -29,6 +29,18 @@
     "photo_credit": "",
     "word_count": 434
   },
+  "hiroshima-miyajima": {
+    "published_at": "2026-12-06T15:46:03Z",
+    "description": "A practical route through Miyajima Japan covering Hiroshima itinerary, Miyajima Island, and Itsukushima Shrine, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "MAK0T0 / Pixabay",
+    "word_count": 441
+  },
+  "japan-cherry-blossom": {
+    "published_at": "2026-12-06T15:46:03Z",
+    "description": "A practical route through Kyoto Sakura covering Japan sakura 2027, cherry blossom itinerary, and Kyoto spring travel, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "ChiemSeherin / Pixabay",
+    "word_count": 447
+  },
   "kyoto-4-days": {
     "published_at": "2026-12-02T17:50:15Z",
     "description": "A practical route through Kyoto covering Fushimi Inari, Arashiyama, and Gion, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -52,6 +64,12 @@
     "description": "A practical route through Milan Italy covering Milan itinerary, Duomo di Milano tickets, and Last Supper Milan, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "photophonico / Pixabay",
     "word_count": 447
+  },
+  "mount-fuji-day-trip": {
+    "published_at": "2026-12-06T15:46:02Z",
+    "description": "A practical route through Mount Fuji covering Mount Fuji day trip, Kawaguchiko guide, and Chureito Pagoda, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "oadtz / Pixabay",
+    "word_count": 445
   },
   "naples-pompeii-trip": {
     "published_at": "2026-12-04T06:43:22Z",
