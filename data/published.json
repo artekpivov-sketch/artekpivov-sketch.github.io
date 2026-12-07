@@ -29,6 +29,12 @@
     "photo_credit": "",
     "word_count": 434
   },
+  "hakone-onsen-guide": {
+    "published_at": "2026-12-07T19:48:50Z",
+    "description": "A practical route through Hakone Japan covering Hakone itinerary, Japan onsen guide, and Hakone Free Pass, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "aineeeeeeel / Pixabay",
+    "word_count": 445
+  },
   "hiroshima-miyajima": {
     "published_at": "2026-12-06T15:46:03Z",
     "description": "A practical route through Miyajima Japan covering Hiroshima itinerary, Miyajima Island, and Itsukushima Shrine, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -40,6 +46,12 @@
     "description": "A practical route through Kyoto Sakura covering Japan sakura 2027, cherry blossom itinerary, and Kyoto spring travel, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "ChiemSeherin / Pixabay",
     "word_count": 447
+  },
+  "japan-esim-data-guide": {
+    "published_at": "2026-12-07T19:48:51Z",
+    "description": "A practical route through Tokyo Street covering Japan eSIM guide, pocket wifi vs eSIM Japan, and Tokyo travel tips, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "yoonason23 / Pixabay",
+    "word_count": 451
   },
   "kyoto-4-days": {
     "published_at": "2026-12-02T17:50:15Z",
@@ -87,6 +99,12 @@
     "published_at": "2026-12-05T15:43:53Z",
     "description": "A practical route through Osaka Japan covering Osaka itinerary, Dotonbori food guide, and Osaka Castle, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "devinedsel / Pixabay",
+    "word_count": 443
+  },
+  "paris-4-days": {
+    "published_at": "2026-12-07T19:48:51Z",
+    "description": "A practical route through Paris France covering Paris itinerary, Louvre tickets, and Montmartre walking route, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "DavidPogue / Pixabay",
     "word_count": 443
   },
   "rome-5-days": {

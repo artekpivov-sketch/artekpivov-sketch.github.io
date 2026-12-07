@@ -5,10 +5,20 @@
     <link>https://artekpivov-sketch.github.io/index.html#board-europe</link>
     <description>New Europe travel routes, day-by-day guides, and practical tips.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:46:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:48:51 GMT</lastBuildDate>
     <generator>Roam &amp; Reason static travel feed builder</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>Paris in 4 Days: Louvre Strategy, Montmartre, and Seine Cruises</title>
+      <description>A practical route through Paris France covering Paris itinerary, Louvre tickets, and Montmartre walking route, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/paris-4-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/paris-4-days.html</guid>
+      <pubDate>Mon, 07 Dec 2026 19:48:51 GMT</pubDate>
+      <category>Europe</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/paris-4-days.jpg" type="image/jpeg" length="274935" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/paris-4-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>Swiss Alps by Train: A 6-Day Scenic Rail Route</title>
       <description>A practical route through Swiss Alps covering Interlaken, Jungfrau, and Glacier Express, plus where to stay, what to eat, and which tickets to book ahead.</description>

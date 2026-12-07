@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-06T15:46:03Z",
+  "generated_at": "2026-12-07T19:48:51Z",
   "guides": [
+    {
+      "id": "paris-4-days",
+      "board_slug": "europe",
+      "destination": "Paris France",
+      "title": "Paris in 4 Days: Louvre Strategy, Montmartre, and Seine Cruises",
+      "description": "A practical route through Paris France covering Paris itinerary, Louvre tickets, and Montmartre walking route, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-07T19:48:51Z",
+      "word_count": 443,
+      "photo_credit": "DavidPogue / Pixabay",
+      "pin_path": "assets/pins/paris-4-days.jpg",
+      "pin_bytes": 274935
+    },
+    {
+      "id": "japan-esim-data-guide",
+      "board_slug": "japan",
+      "destination": "Tokyo Street",
+      "title": "Staying Connected in Japan: Best Travel eSIM Setup Before You Land",
+      "description": "A practical route through Tokyo Street covering Japan eSIM guide, pocket wifi vs eSIM Japan, and Tokyo travel tips, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-07T19:48:51Z",
+      "word_count": 451,
+      "photo_credit": "yoonason23 / Pixabay",
+      "pin_path": "assets/pins/japan-esim-data-guide.jpg",
+      "pin_bytes": 269532
+    },
+    {
+      "id": "hakone-onsen-guide",
+      "board_slug": "japan",
+      "destination": "Hakone Japan",
+      "title": "Hakone 2-Day Escape: Hot Springs, Open-Air Museum, and Lake Ashi",
+      "description": "A practical route through Hakone Japan covering Hakone itinerary, Japan onsen guide, and Hakone Free Pass, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-07T19:48:50Z",
+      "word_count": 445,
+      "photo_credit": "aineeeeeeel / Pixabay",
+      "pin_path": "assets/pins/hakone-onsen-guide.jpg",
+      "pin_bytes": 180483
+    },
     {
       "id": "japan-cherry-blossom",
       "board_slug": "japan",
