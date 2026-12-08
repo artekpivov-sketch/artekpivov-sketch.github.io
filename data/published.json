@@ -5,6 +5,12 @@
     "photo_credit": "Anemone123 / Pixabay",
     "word_count": 447
   },
+  "amsterdam-weekend": {
+    "published_at": "2026-12-08T18:40:36Z",
+    "description": "A practical route through Amsterdam Netherlands covering Amsterdam itinerary, Rijksmuseum tickets, and canal cruise Amsterdam, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "annabiasoli / Pixabay",
+    "word_count": 443
+  },
   "barcelona-city-tour": {
     "published_at": "2026-12-02T18:31:34Z",
     "description": "A practical route through Barcelona covering Sagrada Familia, Gothic Quarter, and Park Guell, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -71,6 +77,12 @@
     "photo_credit": "",
     "word_count": 438
   },
+  "london-3-days": {
+    "published_at": "2026-12-08T18:40:36Z",
+    "description": "A practical route through London UK covering London itinerary, Tower of London, and Borough Market, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "JordanHoliday / Pixabay",
+    "word_count": 443
+  },
   "milan-2-days": {
     "published_at": "2026-12-03T13:02:18Z",
     "description": "A practical route through Milan Italy covering Milan itinerary, Duomo di Milano tickets, and Last Supper Milan, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -106,6 +118,12 @@
     "description": "A practical route through Paris France covering Paris itinerary, Louvre tickets, and Montmartre walking route, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "DavidPogue / Pixabay",
     "word_count": 443
+  },
+  "prague-3-days": {
+    "published_at": "2026-12-08T18:40:37Z",
+    "description": "A practical route through Prague Czechia covering Prague itinerary, Charles Bridge sunrise, and Prague Castle tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "annietyli / Pixabay",
+    "word_count": 445
   },
   "rome-5-days": {
     "published_at": "2026-12-02T10:59:46Z",

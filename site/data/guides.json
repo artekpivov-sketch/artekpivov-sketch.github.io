@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-07T19:48:51Z",
+  "generated_at": "2026-12-08T18:40:37Z",
   "guides": [
+    {
+      "id": "prague-3-days",
+      "board_slug": "europe",
+      "destination": "Prague Czechia",
+      "title": "Prague in 3 Days: Old Town, Charles Bridge at Sunrise, and Castle Views",
+      "description": "A practical route through Prague Czechia covering Prague itinerary, Charles Bridge sunrise, and Prague Castle tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-08T18:40:37Z",
+      "word_count": 445,
+      "photo_credit": "annietyli / Pixabay",
+      "pin_path": "assets/pins/prague-3-days.jpg",
+      "pin_bytes": 266024
+    },
+    {
+      "id": "london-3-days",
+      "board_slug": "europe",
+      "destination": "London UK",
+      "title": "London 3-Day Itinerary: Classic Landmarks, Markets, and Hidden Pubs",
+      "description": "A practical route through London UK covering London itinerary, Tower of London, and Borough Market, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-08T18:40:36Z",
+      "word_count": 443,
+      "photo_credit": "JordanHoliday / Pixabay",
+      "pin_path": "assets/pins/london-3-days.jpg",
+      "pin_bytes": 331248
+    },
+    {
+      "id": "amsterdam-weekend",
+      "board_slug": "europe",
+      "destination": "Amsterdam Netherlands",
+      "title": "Amsterdam in 3 Days: Canals, Museums, and Jordaan Coffee Spots",
+      "description": "A practical route through Amsterdam Netherlands covering Amsterdam itinerary, Rijksmuseum tickets, and canal cruise Amsterdam, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-08T18:40:36Z",
+      "word_count": 443,
+      "photo_credit": "annabiasoli / Pixabay",
+      "pin_path": "assets/pins/amsterdam-weekend.jpg",
+      "pin_bytes": 287130
+    },
     {
       "id": "paris-4-days",
       "board_slug": "europe",

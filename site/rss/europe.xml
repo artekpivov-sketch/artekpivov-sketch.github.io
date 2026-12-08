@@ -5,10 +5,40 @@
     <link>https://artekpivov-sketch.github.io/index.html#board-europe</link>
     <description>New Europe travel routes, day-by-day guides, and practical tips.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:48:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:40:37 GMT</lastBuildDate>
     <generator>Roam &amp; Reason static travel feed builder</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>Prague in 3 Days: Old Town, Charles Bridge at Sunrise, and Castle Views</title>
+      <description>A practical route through Prague Czechia covering Prague itinerary, Charles Bridge sunrise, and Prague Castle tickets, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/prague-3-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/prague-3-days.html</guid>
+      <pubDate>Tue, 08 Dec 2026 18:40:37 GMT</pubDate>
+      <category>Europe</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/prague-3-days.jpg" type="image/jpeg" length="266024" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/prague-3-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>London 3-Day Itinerary: Classic Landmarks, Markets, and Hidden Pubs</title>
+      <description>A practical route through London UK covering London itinerary, Tower of London, and Borough Market, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/london-3-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/london-3-days.html</guid>
+      <pubDate>Tue, 08 Dec 2026 18:40:36 GMT</pubDate>
+      <category>Europe</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/london-3-days.jpg" type="image/jpeg" length="331248" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/london-3-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Amsterdam in 3 Days: Canals, Museums, and Jordaan Coffee Spots</title>
+      <description>A practical route through Amsterdam Netherlands covering Amsterdam itinerary, Rijksmuseum tickets, and canal cruise Amsterdam, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/amsterdam-weekend.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/amsterdam-weekend.html</guid>
+      <pubDate>Tue, 08 Dec 2026 18:40:36 GMT</pubDate>
+      <category>Europe</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/amsterdam-weekend.jpg" type="image/jpeg" length="287130" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/amsterdam-weekend.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>Paris in 4 Days: Louvre Strategy, Montmartre, and Seine Cruises</title>
       <description>A practical route through Paris France covering Paris itinerary, Louvre tickets, and Montmartre walking route, plus where to stay, what to eat, and which tickets to book ahead.</description>
