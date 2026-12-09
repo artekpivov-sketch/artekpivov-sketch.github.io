@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-09T11:52:01Z",
+  "generated_at": "2026-12-09T21:15:00Z",
   "guides": [
+    {
+      "id": "barcelona-pass-review",
+      "board_slug": "city-tours",
+      "destination": "Barcelona Architecture",
+      "title": "Is a Barcelona Sightseeing Pass Worth It? 3-Day Cost Breakdown",
+      "description": "A practical route through Barcelona Architecture covering Barcelona pass worth it, Go City Barcelona, and Casa Batllo tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-09T21:15:00Z",
+      "word_count": 449,
+      "photo_credit": "Antonio_Cansino / Pixabay",
+      "pin_path": "assets/pins/barcelona-pass-review.jpg",
+      "pin_bytes": 282872
+    },
+    {
+      "id": "new-york-pass-guide",
+      "board_slug": "city-tours",
+      "destination": "New York Skyline",
+      "title": "New York City Top Observation Decks: Edge, Summit, and Top of the Rock",
+      "description": "A practical route through New York Skyline covering NYC observation decks, New York sightseeing pass, and Manhattan itinerary, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-09T21:14:59Z",
+      "word_count": 450,
+      "photo_credit": "ojdClam / Pixabay",
+      "pin_path": "assets/pins/new-york-pass-guide.jpg",
+      "pin_bytes": 407872
+    },
+    {
+      "id": "florence-uffizi-tips",
+      "board_slug": "city-tours",
+      "destination": "Florence Italy",
+      "title": "Uffizi Gallery & Accademia in One Day: Florence Art Lover's Plan",
+      "description": "A practical route through Florence Italy covering Uffizi Gallery tickets, Statue of David Florence, and Florence museum pass, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-09T21:14:59Z",
+      "word_count": 449,
+      "photo_credit": "C1superstar / Pixabay",
+      "pin_path": "assets/pins/florence-uffizi-tips.jpg",
+      "pin_bytes": 285488
+    },
+    {
+      "id": "tokyo-teamlab-guide",
+      "board_slug": "city-tours",
+      "destination": "Tokyo Museum",
+      "title": "teamLab Planets vs Borderless Tokyo: Which Digital Art Museum to Pick",
+      "description": "A practical route through Tokyo Museum covering teamLab Planets tickets, teamLab Borderless Tokyo, and Tokyo attractions, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-09T21:14:58Z",
+      "word_count": 445,
+      "photo_credit": "pen_ash / Pixabay",
+      "pin_path": "assets/pins/tokyo-teamlab-guide.jpg",
+      "pin_bytes": 382860
+    },
+    {
+      "id": "paris-louvre-route",
+      "board_slug": "city-tours",
+      "destination": "Louvre Paris",
+      "title": "How to See the Louvre in 3 Hours Without Getting Overwhelmed",
+      "description": "A practical route through Louvre Paris covering Louvre Museum tickets, Paris museum guide, and Mona Lisa tips, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-09T21:14:57Z",
+      "word_count": 447,
+      "photo_credit": "Leonhard_Niederwimmer / Pixabay",
+      "pin_path": "assets/pins/paris-louvre-route.jpg",
+      "pin_bytes": 286813
+    },
     {
       "id": "sagrada-familia-guide",
       "board_slug": "city-tours",

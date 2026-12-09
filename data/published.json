@@ -17,6 +17,12 @@
     "photo_credit": "Antonio_Cansino / Pixabay",
     "word_count": 438
   },
+  "barcelona-pass-review": {
+    "published_at": "2026-12-09T21:15:00Z",
+    "description": "A practical route through Barcelona Architecture covering Barcelona pass worth it, Go City Barcelona, and Casa Batllo tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "Antonio_Cansino / Pixabay",
+    "word_count": 449
+  },
   "carry-on-packing": {
     "published_at": "2026-12-02T18:31:36Z",
     "description": "A practical guide to carry-on packing, packing cubes, and travel capsule wardrobe with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
@@ -46,6 +52,12 @@
     "description": "A practical route through Florence covering Uffizi Gallery, Duomo, and Oltrarno, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "",
     "word_count": 434
+  },
+  "florence-uffizi-tips": {
+    "published_at": "2026-12-09T21:14:59Z",
+    "description": "A practical route through Florence Italy covering Uffizi Gallery tickets, Statue of David Florence, and Florence museum pass, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "C1superstar / Pixabay",
+    "word_count": 449
   },
   "hakone-onsen-guide": {
     "published_at": "2026-12-07T19:48:50Z",
@@ -113,6 +125,12 @@
     "photo_credit": "SCAPIN / Pixabay",
     "word_count": 445
   },
+  "new-york-pass-guide": {
+    "published_at": "2026-12-09T21:14:59Z",
+    "description": "A practical route through New York Skyline covering NYC observation decks, New York sightseeing pass, and Manhattan itinerary, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "ojdClam / Pixabay",
+    "word_count": 450
+  },
   "nyc-48-hours": {
     "published_at": "2026-12-02T18:31:34Z",
     "description": "A practical route through New York City covering Manhattan, Central Park, and Brooklyn Bridge, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -130,6 +148,12 @@
     "description": "A practical route through Paris France covering Paris itinerary, Louvre tickets, and Montmartre walking route, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "DavidPogue / Pixabay",
     "word_count": 443
+  },
+  "paris-louvre-route": {
+    "published_at": "2026-12-09T21:14:57Z",
+    "description": "A practical route through Louvre Paris covering Louvre Museum tickets, Paris museum guide, and Mona Lisa tips, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "Leonhard_Niederwimmer / Pixabay",
+    "word_count": 447
   },
   "prague-3-days": {
     "published_at": "2026-12-08T18:40:37Z",
@@ -177,6 +201,12 @@
     "published_at": "2026-12-05T15:43:54Z",
     "description": "A practical route through Tokyo Japan covering Tokyo hidden gems, Yanaka Shimokitazawa, and Japan travel tips, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "phgvu307 / Pixabay",
+    "word_count": 445
+  },
+  "tokyo-teamlab-guide": {
+    "published_at": "2026-12-09T21:14:58Z",
+    "description": "A practical route through Tokyo Museum covering teamLab Planets tickets, teamLab Borderless Tokyo, and Tokyo attractions, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "pen_ash / Pixabay",
     "word_count": 445
   },
   "travel-budget-tips": {
