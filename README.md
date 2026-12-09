@@ -1,6 +1,6 @@
 # Travel Guides — автономный сайт для GitHub Pages
 
-Статический англоязычный (US) справочник маршрутов. GitHub Actions раз в сутки берёт до трёх тем из очереди, генерирует мини-гайды, вертикальные пины 1000×1500 и RSS 2.0 фиды для Pinterest, коммитит результат в `main` и деплоит `site/` на GitHub Pages.
+Статический англоязычный (US) справочник маршрутов. GitHub Actions раз в сутки берёт до пяти тем из очереди, генерирует мини-гайды, вертикальные пины 1000×1500 и RSS 2.0 фиды для Pinterest, коммитит результат в `main` и деплоит `site/` на GitHub Pages.
 
 ```
 config.json                  настройки сайта
@@ -21,7 +21,7 @@ site/                        готовый сайт для GitHub Pages
    - user page (репозиторий `<user>.github.io`): `https://<user>.github.io`.
 4. Запустите workflow вручную: **Actions → Daily publish → Run workflow**. Дальше он идёт по расписанию `06:17 UTC` каждый день.
 
-Первый запуск опубликует 3 темы, следующие — ещё по 3, пока очередь не закончится.
+Первый запуск опубликует 5 тем, следующие — ещё по 5, пока очередь не закончится.
 
 ## Секреты (все необязательные)
 
@@ -51,7 +51,7 @@ id,board_slug,destination,title,keywords,affiliate_url,cta_text,status
 - `status` — `queued` или `published`. Скрипт сам меняет статус после публикации.
 - `board_slug` — имя RSS-фида и Pinterest-доски: `italy`, `japan`, `europe`, `city-tours`, `travel-tips`.
 - `affiliate_url` — замените заглушки `https://example.com/go/...` на реальные партнёрские ссылки. Кнопка получает `rel="sponsored nofollow noopener"`, рядом выводится disclosure.
-- `daily_publish_limit` в `config.json` — сколько статей публиковать за запуск (по умолчанию 3).
+- `daily_publish_limit` в `config.json` — сколько статей публиковать за запуск (по умолчанию 5).
 
 Новый `board_slug` работает автоматически (название составляется из slug). Красивое имя и палитру пина можно добавить в `BOARD_NAMES` / `BOARD_PALETTES` в `scripts/build_content.py`.
 

@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config.json"
@@ -604,28 +604,25 @@ def _wrap_text(draw: ImageDraw.ImageDraw, text: str, font, max_width: int) -> li
     return lines
 
 
-def _vertical_gradient(width: int, height: int, start_alpha: int, end_alpha: int) -> Image.Image:
-    overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(overlay)
-    for y in range(height):
-        ratio = y / max(1, height - 1)
-        alpha = int(start_alpha + (end_alpha - start_alpha) * ratio)
-        draw.line([(0, y), (width, y)], fill=(8, 10, 9, alpha))
-    return overlay
+def _mix_color(color: tuple[int, int, int], target: tuple[int, int, int], ratio: float) -> tuple[int, int, int]:
+    return tuple(int(color[i] + (target[i] - color[i]) * ratio) for i in range(3))
 
 
 def _gradient_background(topic: dict) -> Image.Image:
-    top, bottom = BOARD_PALETTES.get(
+    accent = BOARD_PALETTES.get(
         topic["board_slug"],
         ((62, 96, 90), (22, 34, 32)),
-    )
-    small = Image.new("RGB", (48, 72))
+    )[0]
+    top = _mix_color(accent, (255, 255, 255), 0.62)
+    bottom = _mix_color(accent, (255, 248, 236), 0.90)
+
+    small = Image.new("RGB", (64, 96))
     pixels = small.load()
-    for y in range(72):
-        ratio = y / 71
+    for y in range(96):
+        ratio = y / 95
         eased = ratio * ratio * (3 - 2 * ratio)
         color = tuple(int(top[i] + (bottom[i] - top[i]) * eased) for i in range(3))
-        for x in range(48):
+        for x in range(64):
             pixels[x, y] = color
     background = small.resize((PIN_W, PIN_H), Image.Resampling.BICUBIC)
 
@@ -633,16 +630,36 @@ def _gradient_background(topic: dict) -> Image.Image:
     rng = random.Random(seed)
     decor = Image.new("RGBA", (PIN_W, PIN_H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(decor)
-    accent = BOARD_PALETTES.get(topic["board_slug"], ((198, 92, 52), (0, 0, 0)))[0]
-    for index in range(5):
+    for index in range(7):
         radius = rng.randint(180, 460)
         cx = rng.randint(-120, PIN_W + 120)
         cy = rng.randint(80, 1250)
-        alpha = 34 if index % 2 == 0 else 22
-        color = (*accent, alpha) if index % 2 == 0 else (255, 245, 225, alpha)
+        if index % 3 == 0:
+            color = (*accent, 58)
+        elif index % 3 == 1:
+            color = (255, 255, 255, 95)
+        else:
+            color = (*_mix_color(accent, (255, 255, 255), 0.35), 60)
         draw.ellipse((cx - radius, cy - radius, cx + radius, cy + radius), fill=color)
-    decor = decor.filter(ImageFilter.GaussianBlur(70))
+    decor = decor.filter(ImageFilter.GaussianBlur(80))
     return Image.alpha_composite(background.convert("RGBA"), decor)
+
+
+def _split_title(title: str) -> tuple[str, str]:
+    title = title.strip()
+
+    def capitalize(text: str) -> str:
+        return f"{text[0].upper()}{text[1:]}" if text else text
+
+    if ":" in title:
+        headline, tail = title.split(":", 1)
+        headline, tail = headline.strip(), tail.strip()
+        if headline and tail:
+            return headline, capitalize(tail)
+    words = title.split()
+    if len(words) > 8:
+        return " ".join(words[:7]), capitalize(" ".join(words[7:]))
+    return title, ""
 
 
 def _photo_query(topic: dict) -> str:
@@ -673,11 +690,14 @@ def _download_photo(url: str, provider: str, topic_id: str) -> Image.Image | Non
         return None
     if image.width < 600 or image.height < 900:
         return None
-    return ImageOps.fit(
+    fitted = ImageOps.fit(
         image.convert("RGB"),
         (PIN_W, PIN_H),
         method=Image.Resampling.LANCZOS,
     )
+    fitted = ImageEnhance.Brightness(fitted).enhance(1.07)
+    fitted = ImageEnhance.Color(fitted).enhance(1.07)
+    return ImageEnhance.Contrast(fitted).enhance(1.03)
 
 
 def _provider_credit(name: object, provider: str) -> str:
@@ -802,16 +822,8 @@ def _pin_background(topic: dict) -> tuple[Image.Image, str]:
     photo = _photo_background(topic)
     if photo:
         background, credit = photo
-        background = background.convert("RGBA")
-        background = Image.alpha_composite(background, Image.new("RGBA", (PIN_W, PIN_H), (10, 12, 11, 42)))
-    else:
-        background, credit = _gradient_background(topic), ""
-
-    top = _vertical_gradient(PIN_W, 440, 150, 0)
-    background.paste(top, (0, 0), top)
-    bottom = _vertical_gradient(PIN_W, 220, 0, 120)
-    background.paste(bottom, (0, PIN_H - 220), bottom)
-    return background, credit
+        return background.convert("RGBA"), credit
+    return _gradient_background(topic), ""
 
 
 def generate_pin(topic: dict, cfg: dict, pin_path: Path) -> str:
@@ -819,79 +831,169 @@ def generate_pin(topic: dict, cfg: dict, pin_path: Path) -> str:
     canvas = background.convert("RGBA")
     draw = ImageDraw.Draw(canvas)
 
-    panel_top = 680
-    brand_font = _font(26, bold=True)
-    draw.text((72, 62), cfg["site_title"].upper(), font=brand_font, fill=(255, 255, 255, 238))
-    draw.line((74, 106, 184, 106), fill=(198, 92, 52, 255), width=4)
+    card_x0, card_x1 = 64, 936
+    card_top = 140
+    pad_x = 48
+    text_width = card_x1 - card_x0 - pad_x * 2
+    badge_h = 48
+    badge_gap = 34
+    sub_gap = 26
+    cta_gap = 30
+    cta_h = 26
+    pad_top = 46
+    pad_bottom = 44
+    max_card_height = 1040
 
-    board_font = _font(20, bold=True)
-    board_label = board_name(topic["board_slug"]).upper()
-    board_width = draw.textlength(board_label, font=board_font)
-    pill_left = max(600, 920 - board_width - 36)
-    draw.rounded_rectangle((pill_left, 54, 920, 108), radius=27, fill=(12, 16, 15, 178))
+    headline, subhead = _split_title(topic["title"])
+    chosen = None
+    for head_size in range(94, 51, -2):
+        head_font = _font(head_size, bold=True)
+        head_lines = _wrap_text(draw, headline, head_font, text_width)
+        if not head_lines or len(head_lines) > 5:
+            continue
+        head_lh = int(head_size * 1.06)
+        for sub_size in (42, 40, 38, 36, 34, 32, 30):
+            sub_font = _font(sub_size, bold=False)
+            sub_lines = _wrap_text(draw, subhead, sub_font, text_width) if subhead else []
+            if len(sub_lines) > 4:
+                continue
+            sub_lh = int(sub_size * 1.18)
+            height = pad_top + badge_h + badge_gap + len(head_lines) * head_lh
+            if sub_lines:
+                height += sub_gap + len(sub_lines) * sub_lh
+            height += cta_gap + cta_h + pad_bottom
+            if height <= max_card_height:
+                chosen = (head_font, head_lines, head_lh, sub_font, sub_lines, sub_lh, height)
+                break
+        if chosen:
+            break
+
+    if chosen is None:
+        head_font = _font(52, bold=True)
+        head_lines = _wrap_text(draw, headline, head_font, text_width)[:5]
+        head_lh = 55
+        sub_font = _font(28, bold=False)
+        sub_lines = _wrap_text(draw, subhead, sub_font, text_width)[:3] if subhead else []
+        sub_lh = 33
+        height = pad_top + badge_h + badge_gap + len(head_lines) * head_lh
+        if sub_lines:
+            height += sub_gap + len(sub_lines) * sub_lh
+        height += cta_gap + cta_h + pad_bottom
+        chosen = (head_font, head_lines, head_lh, sub_font, sub_lines, sub_lh, height)
+
+    head_font, head_lines, head_lh, sub_font, sub_lines, sub_lh, card_height = chosen
+    card_bottom = card_top + card_height
+
+    shadow = Image.new("RGBA", (PIN_W, PIN_H), (0, 0, 0, 0))
+    shadow_draw = ImageDraw.Draw(shadow)
+    shadow_draw.rounded_rectangle(
+        (card_x0 + 6, card_top + 18, card_x1 + 6, card_bottom + 18),
+        radius=44,
+        fill=(24, 22, 18, 60),
+    )
+    shadow = shadow.filter(ImageFilter.GaussianBlur(26))
+    canvas = Image.alpha_composite(canvas, shadow)
+    draw = ImageDraw.Draw(canvas)
+
+    draw.rounded_rectangle(
+        (card_x0, card_top, card_x1, card_bottom),
+        radius=44,
+        fill=(255, 250, 242, 232),
+        outline=(255, 255, 255, 248),
+        width=2,
+    )
+
+    accent = BOARD_PALETTES.get(topic["board_slug"], ((198, 92, 52), (0, 0, 0)))[0]
+    badge_color = _mix_color(accent, (0, 0, 0), 0.18)
+    next_year = datetime.now(timezone.utc).year + 1
+    destination = topic["destination"].strip()
+    if destination.lower() == "anywhere":
+        badge_text = f"{next_year} TRAVEL GUIDE"
+    else:
+        badge_text = f"{destination.upper()} · {next_year}"
+
+    badge_size = 22
+    badge_font = _font(badge_size, bold=True)
+    while draw.textlength(badge_text, font=badge_font) > text_width - 44 and badge_size > 16:
+        badge_size -= 1
+        badge_font = _font(badge_size, bold=True)
+    while draw.textlength(badge_text, font=badge_font) > text_width - 44 and len(badge_text) > 4:
+        badge_text = badge_text[:-2].rstrip(" ·") + "…"
+    badge_w = min(text_width, draw.textlength(badge_text, font=badge_font) + 44)
+    badge_x = card_x0 + pad_x
+    badge_y = card_top + pad_top
+    draw.rounded_rectangle(
+        (badge_x, badge_y, badge_x + badge_w, badge_y + badge_h),
+        radius=24,
+        fill=(*badge_color, 255),
+    )
     draw.text(
-        ((pill_left + 920) / 2, 81),
-        board_label,
-        font=board_font,
-        fill=(255, 255, 255, 235),
+        (badge_x + badge_w / 2, badge_y + badge_h / 2),
+        badge_text,
+        font=badge_font,
+        fill=(255, 255, 255, 255),
         anchor="mm",
     )
 
-    kicker_font = _font(26, bold=True)
-    if topic["destination"].strip().lower() == "anywhere":
-        kicker = "PRACTICAL TRAVEL GUIDE"
-    else:
-        kicker = f"{topic['destination'].upper()}  ·  {board_label}"
-
-    title = topic["title"].strip()
-    title_top = panel_top + 104
-    max_title_bottom = 1228
-    max_width = 776
-
-    chosen_font = _font(46, bold=True)
-    chosen_lines = _wrap_text(draw, title, chosen_font, max_width)
-    chosen_line_height = 56
-    for size in range(82, 43, -2):
-        candidate = _font(size, bold=True)
-        lines = _wrap_text(draw, title, candidate, max_width)
-        line_height = int(size * 1.18)
-        if len(lines) <= 6 and title_top + len(lines) * line_height <= max_title_bottom:
-            chosen_font, chosen_lines, chosen_line_height = candidate, lines, line_height
-            break
-
-    title_end = title_top + len(chosen_lines) * chosen_line_height
-    panel_bottom = min(1350, max(1080, title_end + 120))
-    draw.rounded_rectangle(
-        (64, panel_top, 936, panel_bottom),
-        radius=36,
-        fill=(12, 16, 15, 208),
-    )
-
-    draw.text((112, panel_top + 42), kicker, font=kicker_font, fill=(240, 178, 122, 255))
-
-    y = title_top
-    for line in chosen_lines:
-        draw.text((112, y), line, font=chosen_font, fill=(255, 253, 247, 255))
-        y += chosen_line_height
-
-    footer_rule_y = panel_bottom - 96
-    draw.line((112, footer_rule_y, 888, footer_rule_y), fill=(255, 255, 255, 46), width=2)
-    footer_font = _font(24, bold=True)
+    y = badge_y + badge_h + badge_gap
+    for line in head_lines:
+        draw.text((card_x0 + pad_x, y), line, font=head_font, fill=(24, 27, 23, 255))
+        y += head_lh
+    if sub_lines:
+        y += sub_gap
+        for line in sub_lines:
+            draw.text((card_x0 + pad_x, y), line, font=sub_font, fill=(74, 76, 68, 255))
+            y += sub_lh
+    y += cta_gap
     draw.text(
-        (112, footer_rule_y + 26),
+        (card_x0 + pad_x, y),
         "READ THE FULL GUIDE  →",
-        font=footer_font,
-        fill=(240, 178, 122, 255),
+        font=_font(21, bold=True),
+        fill=(*badge_color, 255),
     )
 
-    if credit:
-        credit_font = _font(17, bold=False)
-        draw.text(
-            (72, 1428),
-            f"PHOTO: {_credit_label(credit).upper()}",
-            font=credit_font,
-            fill=(255, 255, 255, 205),
-        )
+    domain = cfg["base_url"].split("//", 1)[-1].split("/", 1)[0].strip() or "artekpivov-sketch.github.io"
+    credit_text = f"Photo: {_credit_label(credit)}" if credit else ""
+    domain_font = _font(25, bold=True)
+    credit_size = 16
+    credit_font = _font(credit_size, bold=False)
+    while credit_text and draw.textlength(credit_text, font=credit_font) > PIN_W - 160 and credit_size > 12:
+        credit_size -= 1
+        credit_font = _font(credit_size, bold=False)
+
+    pill_w = max(
+        340,
+        draw.textlength(domain, font=domain_font) + 64,
+        draw.textlength(credit_text, font=credit_font) + 64 if credit_text else 0,
+    )
+    pill_w = min(pill_w, PIN_W - 80)
+    pill_h = 80 if credit_text else 62
+    pill_x = (PIN_W - pill_w) / 2
+    pill_y = 1400 if credit_text else 1412
+
+    pill_shadow = Image.new("RGBA", (PIN_W, PIN_H), (0, 0, 0, 0))
+    pill_shadow_draw = ImageDraw.Draw(pill_shadow)
+    pill_shadow_draw.rounded_rectangle(
+        (pill_x + 4, pill_y + 10, pill_x + pill_w + 4, pill_y + pill_h + 10),
+        radius=pill_h / 2,
+        fill=(24, 22, 18, 55),
+    )
+    pill_shadow = pill_shadow.filter(ImageFilter.GaussianBlur(16))
+    canvas = Image.alpha_composite(canvas, pill_shadow)
+    draw = ImageDraw.Draw(canvas)
+
+    draw.rounded_rectangle(
+        (pill_x, pill_y, pill_x + pill_w, pill_y + pill_h),
+        radius=pill_h / 2,
+        fill=(255, 251, 244, 234),
+        outline=(255, 255, 255, 250),
+        width=2,
+    )
+    if credit_text:
+        draw.text((PIN_W / 2, pill_y + 26), domain, font=domain_font, fill=(28, 30, 26, 255), anchor="mm")
+        draw.text((PIN_W / 2, pill_y + 56), credit_text, font=credit_font, fill=(98, 98, 88, 255), anchor="mm")
+    else:
+        draw.text((PIN_W / 2, pill_y + 31), domain, font=domain_font, fill=(28, 30, 26, 255), anchor="mm")
 
     pin_path.parent.mkdir(parents=True, exist_ok=True)
     output = canvas.convert("RGB")
