@@ -29,6 +29,18 @@
     "photo_credit": "djedj / Pixabay",
     "word_count": 445
   },
+  "colosseum-arena-tips": {
+    "published_at": "2026-12-09T11:52:00Z",
+    "description": "A practical route through Colosseum Rome covering Colosseum tickets, Colosseum arena floor, and Rome walking tours, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "MARTINOPHUC / Pixabay",
+    "word_count": 445
+  },
+  "dublin-3-days": {
+    "published_at": "2026-12-09T11:52:00Z",
+    "description": "A practical route through Dublin Ireland covering Dublin itinerary, Book of Kells tickets, and Guinness Storehouse, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "LeBonVieuxMax / Pixabay",
+    "word_count": 445
+  },
   "florence-3-days": {
     "published_at": "2026-12-02T10:59:46Z",
     "description": "A practical route through Florence covering Uffizi Gallery, Duomo, and Oltrarno, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -137,6 +149,18 @@
     "photo_credit": "JerOme82 / Pixabay",
     "word_count": 449
   },
+  "sagrada-familia-guide": {
+    "published_at": "2026-12-09T11:52:01Z",
+    "description": "A practical route through Barcelona Spain covering Sagrada Familia tickets, Park Guell Barcelona, and Gaudi architecture tour, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "Antonio_Cansino / Pixabay",
+    "word_count": 447
+  },
+  "santorini-4-days": {
+    "published_at": "2026-12-09T11:51:59Z",
+    "description": "A practical route through Santorini Greece covering Santorini itinerary, Oia sunset spots, and Greece island hopping, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "danimeili / Pixabay",
+    "word_count": 445
+  },
   "swiss-alps-train": {
     "published_at": "2026-12-02T17:50:15Z",
     "description": "A practical route through Swiss Alps covering Interlaken, Jungfrau, and Glacier Express, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -166,5 +190,11 @@
     "description": "A practical route through Venice Italy covering Venice itinerary, St Marks Basilica tickets, and Murano Burano, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "MartinaFliegerova / Pixabay",
     "word_count": 445
+  },
+  "vienna-3-days": {
+    "published_at": "2026-12-09T11:51:59Z",
+    "description": "A practical route through Vienna Austria covering Vienna itinerary, Schonbrunn Palace tickets, and Belvedere Museum, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "8moments / Pixabay",
+    "word_count": 443
   }
 }

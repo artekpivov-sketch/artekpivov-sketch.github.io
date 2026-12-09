@@ -5,10 +5,30 @@
     <link>https://artekpivov-sketch.github.io/index.html#board-city-tours</link>
     <description>New City Tours travel routes, day-by-day guides, and practical tips.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:40:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:52:01 GMT</lastBuildDate>
     <generator>Roam &amp; Reason static travel feed builder</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>Sagrada Familia &amp; Park Guell: Best Entry Times and Photo Angles</title>
+      <description>A practical route through Barcelona Spain covering Sagrada Familia tickets, Park Guell Barcelona, and Gaudi architecture tour, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/sagrada-familia-guide.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/sagrada-familia-guide.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:52:01 GMT</pubDate>
+      <category>City Tours</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/sagrada-familia-guide.jpg" type="image/jpeg" length="270861" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/sagrada-familia-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Rome Colosseum Underground &amp; Arena Floor: How to Beat the Crowds</title>
+      <description>A practical route through Colosseum Rome covering Colosseum tickets, Colosseum arena floor, and Rome walking tours, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/colosseum-arena-tips.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/colosseum-arena-tips.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:52:00 GMT</pubDate>
+      <category>City Tours</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/colosseum-arena-tips.jpg" type="image/jpeg" length="276148" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/colosseum-arena-tips.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>New York City in 48 Hours: A First-Timer's Walking Route</title>
       <description>A practical route through New York City covering Manhattan, Central Park, and Brooklyn Bridge, plus where to stay, what to eat, and which tickets to book ahead.</description>

@@ -5,10 +5,40 @@
     <link>https://artekpivov-sketch.github.io/index.html#board-europe</link>
     <description>New Europe travel routes, day-by-day guides, and practical tips.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:40:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:52:01 GMT</lastBuildDate>
     <generator>Roam &amp; Reason static travel feed builder</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>Dublin in 3 Days: Trinity College, Cliff Walks, and Historic Pubs</title>
+      <description>A practical route through Dublin Ireland covering Dublin itinerary, Book of Kells tickets, and Guinness Storehouse, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/dublin-3-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/dublin-3-days.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:52:00 GMT</pubDate>
+      <category>Europe</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/dublin-3-days.jpg" type="image/jpeg" length="397464" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/dublin-3-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Vienna 3-Day Guide: Imperial Palaces, Coffee Houses, and Classical Music</title>
+      <description>A practical route through Vienna Austria covering Vienna itinerary, Schonbrunn Palace tickets, and Belvedere Museum, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/vienna-3-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/vienna-3-days.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:51:59 GMT</pubDate>
+      <category>Europe</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/vienna-3-days.jpg" type="image/jpeg" length="247579" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/vienna-3-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Santorini 4-Day Guide: Oia Sunsets, Fira Hike, and Caldera Cruises</title>
+      <description>A practical route through Santorini Greece covering Santorini itinerary, Oia sunset spots, and Greece island hopping, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/santorini-4-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/santorini-4-days.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:51:59 GMT</pubDate>
+      <category>Europe</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/santorini-4-days.jpg" type="image/jpeg" length="178529" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/santorini-4-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>Prague in 3 Days: Old Town, Charles Bridge at Sunrise, and Castle Views</title>
       <description>A practical route through Prague Czechia covering Prague itinerary, Charles Bridge sunrise, and Prague Castle tickets, plus where to stay, what to eat, and which tickets to book ahead.</description>
