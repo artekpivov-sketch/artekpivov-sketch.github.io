@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-09T21:15:00Z",
+  "generated_at": "2026-12-10T22:58:37Z",
   "guides": [
+    {
+      "id": "europe-train-tips",
+      "board_slug": "travel-tips",
+      "destination": "Train Station",
+      "title": "Europe by Train for Beginners: Seat Reservations, Apps, and Timing",
+      "description": "A practical guide to Europe train travel tips, Eurail guide, and high speed trains Europe with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-10T22:58:37Z",
+      "word_count": 396,
+      "photo_credit": "alibon05 / Pixabay",
+      "pin_path": "assets/pins/europe-train-tips.jpg",
+      "pin_bytes": 326966
+    },
+    {
+      "id": "flight-carry-on-tech",
+      "board_slug": "travel-tips",
+      "destination": "Airport Lounge",
+      "title": "10 Carry-On Tech Essentials for Long-Haul International Flights",
+      "description": "A practical guide to long haul flight essentials, carry on tech checklist, and travel gear 2027 with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-10T22:58:36Z",
+      "word_count": 398,
+      "photo_credit": "wal_172619 / Pixabay",
+      "pin_path": "assets/pins/flight-carry-on-tech.jpg",
+      "pin_bytes": 166375
+    },
+    {
+      "id": "city-pass-savings",
+      "board_slug": "travel-tips",
+      "destination": "City Travel",
+      "title": "How City Sightseeing Passes Actually Save You Money on Weekend Trips",
+      "description": "A practical guide to city sightseeing pass tips, Go City savings, and budget Europe travel with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-10T22:58:36Z",
+      "word_count": 396,
+      "photo_credit": "Pexels / Pixabay",
+      "pin_path": "assets/pins/city-pass-savings.jpg",
+      "pin_bytes": 289424
+    },
+    {
+      "id": "first-solo-trip-europe",
+      "board_slug": "travel-tips",
+      "destination": "Solo Travel",
+      "title": "First Solo Trip to Europe: Safest Cities, Trains, and Packing Checklist",
+      "description": "A practical guide to solo travel Europe, safest European cities, and solo female travel tips with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-10T22:58:35Z",
+      "word_count": 396,
+      "photo_credit": "Pexels / Pixabay",
+      "pin_path": "assets/pins/first-solo-trip-europe.jpg",
+      "pin_bytes": 307620
+    },
+    {
+      "id": "europe-esim-guide",
+      "board_slug": "travel-tips",
+      "destination": "Europe Train",
+      "title": "Best eSIM for Europe Multi-Country Trips: Skip Roaming Fees in 2027",
+      "description": "A practical guide to Europe eSIM, international roaming tips, and Eurolink Airalo with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-10T22:58:34Z",
+      "word_count": 390,
+      "photo_credit": "-A1AN / Pixabay",
+      "pin_path": "assets/pins/europe-esim-guide.jpg",
+      "pin_bytes": 293286
+    },
     {
       "id": "barcelona-pass-review",
       "board_slug": "city-tours",
