@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-10T22:58:37Z",
+  "generated_at": "2026-12-11T23:40:38Z",
   "guides": [
+    {
+      "id": "venice-budget-hacks",
+      "board_slug": "italy",
+      "destination": "Venice Canal",
+      "title": "How to Do Venice Without Going Broke: 8 Smart Local Hacks",
+      "description": "A practical route through Venice Canal covering Venice on a budget, cheap Venice tips, and Venice gondola alternatives, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-11T23:40:38Z",
+      "word_count": 449,
+      "photo_credit": "MartinaFliegerova / Pixabay",
+      "pin_path": "assets/pins/venice-budget-hacks.jpg",
+      "pin_bytes": 323551
+    },
+    {
+      "id": "italy-hidden-towns",
+      "board_slug": "italy",
+      "destination": "Tuscany Italy",
+      "title": "9 Fairytale Italian Towns Better Than Crowded Tourist Traps",
+      "description": "A practical route through Tuscany Italy covering hidden gems Italy, small towns Tuscany, and Italy off the beaten path, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-11T23:40:38Z",
+      "word_count": 451,
+      "photo_credit": "C1superstar / Pixabay",
+      "pin_path": "assets/pins/italy-hidden-towns.jpg",
+      "pin_bytes": 275153
+    },
+    {
+      "id": "rome-mistakes-2027",
+      "board_slug": "italy",
+      "destination": "Rome Colosseum",
+      "title": "7 Rookie Mistakes Everyone Makes in Rome (And How to Avoid Them)",
+      "description": "A practical route through Rome Colosseum covering Rome travel mistakes, Rome tips 2027, and Colosseum skip the line, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-11T23:40:37Z",
+      "word_count": 449,
+      "photo_credit": "MARTINOPHUC / Pixabay",
+      "pin_path": "assets/pins/rome-mistakes-2027.jpg",
+      "pin_bytes": 247123
+    },
+    {
+      "id": "shoulder-season-europe",
+      "board_slug": "travel-tips",
+      "destination": "Autumn Europe",
+      "title": "Why Spring & Fall Beat Summer in Europe: Best Months by Country",
+      "description": "A practical guide to shoulder season Europe, best time to visit Italy, and crowd free travel with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-11T23:40:36Z",
+      "word_count": 398,
+      "photo_credit": "Pignatta / Pixabay",
+      "pin_path": "assets/pins/shoulder-season-europe.jpg",
+      "pin_bytes": 375944
+    },
+    {
+      "id": "jet-lag-recovery-plan",
+      "board_slug": "travel-tips",
+      "destination": "Airplane Window",
+      "title": "Beat Jet Lag Fast: A Simple 48-Hour Routine for US-to-Europe Flights",
+      "description": "A practical guide to beat jet lag tips, US to Europe flight routine, and long flight sleep tips with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-11T23:40:36Z",
+      "word_count": 402,
+      "photo_credit": "Javaistan / Pixabay",
+      "pin_path": "assets/pins/jet-lag-recovery-plan.jpg",
+      "pin_bytes": 136658
+    },
     {
       "id": "europe-train-tips",
       "board_slug": "travel-tips",
