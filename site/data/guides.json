@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-11T23:40:38Z",
+  "generated_at": "2026-12-12T22:22:35Z",
   "guides": [
+    {
+      "id": "florence-food-rules",
+      "board_slug": "italy",
+      "destination": "Florence Street",
+      "title": "Eat Like a Local in Florence: 5 Traps Tourists Always Fall For",
+      "description": "A practical route through Florence Street covering where to eat in Florence, Florence food guide, and authentic Tuscan food, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-12T22:22:35Z",
+      "word_count": 451,
+      "photo_credit": "C1superstar / Pixabay",
+      "pin_path": "assets/pins/florence-food-rules.jpg",
+      "pin_bytes": 277331
+    },
+    {
+      "id": "rome-evening-spots",
+      "board_slug": "italy",
+      "destination": "Rome Fountain",
+      "title": "Rome After Sunset: 6 Magical Spots That Are Completely Free",
+      "description": "A practical route through Rome Fountain covering free things to do in Rome, Rome at night, and Trevi Fountain sunrise, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-12T22:22:34Z",
+      "word_count": 453,
+      "photo_credit": "liliy2025 / Pixabay",
+      "pin_path": "assets/pins/rome-evening-spots.jpg",
+      "pin_bytes": 386111
+    },
+    {
+      "id": "dolomites-summer-2027",
+      "board_slug": "italy",
+      "destination": "Dolomites Mountains",
+      "title": "The Exact 4-Day Dolomites Route That Looks Like Another Planet",
+      "description": "A practical route through Dolomites Mountains covering Dolomites itinerary, Lago di Braies, and Seceda hike, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-12T22:22:34Z",
+      "word_count": 443,
+      "photo_credit": "chriszwettler / Pixabay",
+      "pin_path": "assets/pins/dolomites-summer-2027.jpg",
+      "pin_bytes": 290724
+    },
+    {
+      "id": "sicily-7-days-route",
+      "board_slug": "italy",
+      "destination": "Sicily Coast",
+      "title": "Why Everyone Is Booking Sicily in 2027: Perfect 7-Day Route",
+      "description": "A practical route through Sicily Coast covering Sicily 7 day itinerary, Taormina Palermo, and Sicily road trip, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-12T22:22:33Z",
+      "word_count": 447,
+      "photo_credit": "apnear40 / Pixabay",
+      "pin_path": "assets/pins/sicily-7-days-route.jpg",
+      "pin_bytes": 310090
+    },
+    {
+      "id": "pisa-lucca-day-trip",
+      "board_slug": "italy",
+      "destination": "Pisa Italy",
+      "title": "Skip the Pisa Tourist Trap: Do This Gorgeous Day Trip Instead",
+      "description": "A practical route through Pisa Italy covering Pisa Lucca day trip, Florence day trips, and Tuscany train itinerary, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-12T22:22:32Z",
+      "word_count": 449,
+      "photo_credit": "travelwithzhuk / Pixabay",
+      "pin_path": "assets/pins/pisa-lucca-day-trip.jpg",
+      "pin_bytes": 360492
+    },
     {
       "id": "venice-budget-hacks",
       "board_slug": "italy",
