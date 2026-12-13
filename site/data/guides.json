@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-12T22:22:35Z",
+  "generated_at": "2026-12-13T21:50:18Z",
   "guides": [
+    {
+      "id": "japan-on-a-budget",
+      "board_slug": "japan",
+      "destination": "Japanese Ramen",
+      "title": "Is Japan Actually Expensive? Real 2027 Daily Budget Breakdown",
+      "description": "A practical route through Japanese Ramen covering Japan trip cost 2027, cheap Japan travel, and Tokyo budget food, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-13T21:50:18Z",
+      "word_count": 449,
+      "photo_credit": "joannawielgosz / Pixabay",
+      "pin_path": "assets/pins/japan-on-a-budget.jpg",
+      "pin_bytes": 246590
+    },
+    {
+      "id": "kyoto-5am-strategy",
+      "board_slug": "japan",
+      "destination": "Fushimi Inari",
+      "title": "How to See Kyoto's Famous Shrines With Almost Zero Crowds",
+      "description": "A practical route through Fushimi Inari covering Kyoto without crowds, Fushimi Inari early morning, and Arashiyama tips, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-13T21:50:17Z",
+      "word_count": 447,
+      "photo_credit": "k_michels / Pixabay",
+      "pin_path": "assets/pins/kyoto-5am-strategy.jpg",
+      "pin_bytes": 311755
+    },
+    {
+      "id": "japan-mistakes-avoid",
+      "board_slug": "japan",
+      "destination": "Tokyo Crossing",
+      "title": "10 Things Nobody Tells You Before Your First Trip to Japan",
+      "description": "A practical route through Tokyo Crossing covering Japan travel mistakes, Japan etiquette tips, and Tokyo first timer guide, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-13T21:50:16Z",
+      "word_count": 449,
+      "photo_credit": "LoboStudioHamburg / Pixabay",
+      "pin_path": "assets/pins/japan-mistakes-avoid.jpg",
+      "pin_bytes": 401606
+    },
+    {
+      "id": "japan-14-days-golden",
+      "board_slug": "japan",
+      "destination": "Kyoto Temple",
+      "title": "The 14-Day Japan Route Everyone Wishes They Booked the First Time",
+      "description": "A practical route through Kyoto Temple covering 14 days in Japan itinerary, Tokyo Kyoto Osaka route, and first time Japan 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-13T21:50:16Z",
+      "word_count": 455,
+      "photo_credit": "ChiemSeherin / Pixabay",
+      "pin_path": "assets/pins/japan-14-days-golden.jpg",
+      "pin_bytes": 411216
+    },
+    {
+      "id": "italy-train-mistakes",
+      "board_slug": "italy",
+      "destination": "Italian Train",
+      "title": "Italy by Train: The 15-Minute Rule That Saves You Hundreds",
+      "description": "A practical route through Italian Train covering Italy train travel tips, Trenitalia Italo guide, and Rome to Florence train, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-13T21:50:15Z",
+      "word_count": 451,
+      "photo_credit": "Tilgnerpictures / Pixabay",
+      "pin_path": "assets/pins/italy-train-mistakes.jpg",
+      "pin_bytes": 211242
+    },
     {
       "id": "florence-food-rules",
       "board_slug": "italy",
