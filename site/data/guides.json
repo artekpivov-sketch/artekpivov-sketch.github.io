@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-13T21:50:18Z",
+  "generated_at": "2026-12-15T02:00:03Z",
   "guides": [
+    {
+      "id": "shinkansen-luggage-rule",
+      "board_slug": "japan",
+      "destination": "Bullet Train",
+      "title": "Japan Shinkansen Rules Changed: Don't Get Caught With Big Bags",
+      "description": "A practical route through Bullet Train covering Shinkansen oversized luggage, Japan bullet train guide, and Tokyo to Kyoto train, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-15T02:00:03Z",
+      "word_count": 451,
+      "photo_credit": "8618939 / Pixabay",
+      "pin_path": "assets/pins/shinkansen-luggage-rule.jpg",
+      "pin_bytes": 95587
+    },
+    {
+      "id": "tokyo-disney-tips",
+      "board_slug": "japan",
+      "destination": "Tokyo Bay",
+      "title": "Tokyo DisneySea Hacks: Beat the Lines and Save Hours Waiting",
+      "description": "A practical route through Tokyo Bay covering Tokyo DisneySea guide, Disney Premier Access, and Tokyo theme parks, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-15T02:00:02Z",
+      "word_count": 447,
+      "photo_credit": "wniimi / Pixabay",
+      "pin_path": "assets/pins/tokyo-disney-tips.jpg",
+      "pin_bytes": 324346
+    },
+    {
+      "id": "japan-konbini-guide",
+      "board_slug": "japan",
+      "destination": "Tokyo Neon",
+      "title": "7-Eleven & Lawson in Japan: 12 Must-Try Snacks and Travel Hacks",
+      "description": "A practical route through Tokyo Neon covering Japan konbini food, Tokyo convenience store, and cheap meals Japan, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-15T02:00:02Z",
+      "word_count": 447,
+      "photo_credit": "yoonason23 / Pixabay",
+      "pin_path": "assets/pins/japan-konbini-guide.jpg",
+      "pin_bytes": 297940
+    },
+    {
+      "id": "kanazawa-shirakawa",
+      "board_slug": "japan",
+      "destination": "Shirakawa Go",
+      "title": "Skip the Crowds: Why Kanazawa Is the New Kyoto in 2027",
+      "description": "A practical route through Shirakawa Go covering Kanazawa itinerary, Shirakawa go day trip, and Japanese Alps route, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-15T02:00:01Z",
+      "word_count": 447,
+      "photo_credit": "Lee_seonghak / Pixabay",
+      "pin_path": "assets/pins/kanazawa-shirakawa.jpg",
+      "pin_bytes": 310346
+    },
+    {
+      "id": "nara-uji-day-trip",
+      "board_slug": "japan",
+      "destination": "Nara Japan",
+      "title": "Kyoto to Nara & Uji: The Best 1-Day Cultural Escape in Japan",
+      "description": "A practical route through Nara Japan covering Nara day trip from Kyoto, Uji matcha tour, and Nara deer park tips, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-15T02:00:00Z",
+      "word_count": 453,
+      "photo_credit": "agmclellan / Pixabay",
+      "pin_path": "assets/pins/nara-uji-day-trip.jpg",
+      "pin_bytes": 340753
+    },
     {
       "id": "japan-on-a-budget",
       "board_slug": "japan",
