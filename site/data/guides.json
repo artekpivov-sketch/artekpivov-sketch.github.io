@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-15T02:00:03Z",
+  "generated_at": "2026-12-16T02:26:24Z",
   "guides": [
+    {
+      "id": "lisbon-3-days-hills",
+      "board_slug": "europe",
+      "destination": "Lisbon Tram",
+      "title": "Lisbon in 3 Days: Beat the Crowds on Tram 28 & Best Miradouros",
+      "description": "A practical route through Lisbon Tram covering Lisbon 3 day itinerary, Tram 28 tips, and Alfama viewpoints, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T02:26:24Z",
+      "word_count": 447,
+      "photo_credit": "5116225 / Pixabay",
+      "pin_path": "assets/pins/lisbon-3-days-hills.jpg",
+      "pin_bytes": 469947
+    },
+    {
+      "id": "london-free-views",
+      "board_slug": "europe",
+      "destination": "London Bridge",
+      "title": "London on a Budget: 7 Incredible Views & Museums That Cost $0",
+      "description": "A practical route through London Bridge covering free things to do in London, London budget guide, and Sky Garden London, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T02:26:23Z",
+      "word_count": 453,
+      "photo_credit": "26798947 / Pixabay",
+      "pin_path": "assets/pins/london-free-views.jpg",
+      "pin_bytes": 286389
+    },
+    {
+      "id": "barcelona-pickpocket",
+      "board_slug": "europe",
+      "destination": "Barcelona Beach",
+      "title": "Barcelona 2027: How to See Every Gaudi Masterpiece Stress-Free",
+      "description": "A practical route through Barcelona Beach covering Barcelona itinerary 2027, Gaudi architecture, and Sagrada Familia tips, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T02:26:23Z",
+      "word_count": 445,
+      "photo_credit": "frank2016wang / Pixabay",
+      "pin_path": "assets/pins/barcelona-pickpocket.jpg",
+      "pin_bytes": 203688
+    },
+    {
+      "id": "paris-mistakes-2027",
+      "board_slug": "europe",
+      "destination": "Eiffel Tower",
+      "title": "Stop Wasting Half Your Day in Paris: 6 Smart Shortcuts",
+      "description": "A practical route through Eiffel Tower covering Paris travel mistakes, skip the line Paris, and Eiffel Tower tips, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T02:26:22Z",
+      "word_count": 449,
+      "photo_credit": "sulox32 / Pixabay",
+      "pin_path": "assets/pins/paris-mistakes-2027.jpg",
+      "pin_bytes": 292359
+    },
+    {
+      "id": "europe-10-days-cheap",
+      "board_slug": "europe",
+      "destination": "European Old Town",
+      "title": "How to See 3 European Countries in 10 Days Without Burnout",
+      "description": "A practical route through European Old Town covering 10 days in Europe itinerary, multi country Europe trip, and Europe train route 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T02:26:22Z",
+      "word_count": 458,
+      "photo_credit": "icecube11 / Pixabay",
+      "pin_path": "assets/pins/europe-10-days-cheap.jpg",
+      "pin_bytes": 387885
+    },
     {
       "id": "shinkansen-luggage-rule",
       "board_slug": "japan",
