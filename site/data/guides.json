@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-16T02:26:24Z",
+  "generated_at": "2026-12-16T17:21:38Z",
   "guides": [
+    {
+      "id": "rome-pass-vs-tickets",
+      "board_slug": "city-tours",
+      "destination": "Rome Architecture",
+      "title": "Roma Pass vs Go City vs Single Tickets: What Actually Saves Money",
+      "description": "A practical route through Rome Architecture covering Rome pass comparison, Colosseum Vatican tickets, and save money in Rome, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T17:21:38Z",
+      "word_count": 449,
+      "photo_credit": "MARTINOPHUC / Pixabay",
+      "pin_path": "assets/pins/rome-pass-vs-tickets.jpg",
+      "pin_bytes": 300969
+    },
+    {
+      "id": "europe-spring-places",
+      "board_slug": "europe",
+      "destination": "Hallstatt Austria",
+      "title": "7 Best Places in Europe for Spring 2027 Before Summer Crowds Hit",
+      "description": "A practical route through Hallstatt Austria covering Europe spring destinations, best April Europe trips, and Europe 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T17:21:37Z",
+      "word_count": 447,
+      "photo_credit": "ahmetyuksek / Pixabay",
+      "pin_path": "assets/pins/europe-spring-places.jpg",
+      "pin_bytes": 304688
+    },
+    {
+      "id": "edinburgh-3-days-magic",
+      "board_slug": "europe",
+      "destination": "Edinburgh Castle",
+      "title": "Edinburgh in 3 Days: Real Harry Potter Streets & Highland Views",
+      "description": "A practical route through Edinburgh Castle covering Edinburgh 3 day itinerary, Edinburgh Castle tickets, and Scotland travel guide 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T17:21:36Z",
+      "word_count": 451,
+      "photo_credit": "MariaToros / Pixabay",
+      "pin_path": "assets/pins/edinburgh-3-days-magic.jpg",
+      "pin_bytes": 449963
+    },
+    {
+      "id": "amsterdam-museum-hack",
+      "board_slug": "europe",
+      "destination": "Amsterdam Canal",
+      "title": "Amsterdam Museums Sold Out? Here Is How to Still Get In",
+      "description": "A practical route through Amsterdam Canal covering Van Gogh Museum tickets, Anne Frank House tips, and Amsterdam travel guide 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T17:21:36Z",
+      "word_count": 453,
+      "photo_credit": "lubovlisitsa / Pixabay",
+      "pin_path": "assets/pins/amsterdam-museum-hack.jpg",
+      "pin_bytes": 313934
+    },
+    {
+      "id": "budapest-thermal-bath",
+      "board_slug": "europe",
+      "destination": "Budapest Parliament",
+      "title": "Budapest Weekend Guide: Thermal Baths, Ruin Bars & River Views",
+      "description": "A practical route through Budapest Parliament covering Budapest itinerary, Szechenyi thermal bath, and Danube river cruise, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-16T17:21:35Z",
+      "word_count": 445,
+      "photo_credit": "detait / Pixabay",
+      "pin_path": "assets/pins/budapest-thermal-bath.jpg",
+      "pin_bytes": 366879
+    },
     {
       "id": "lisbon-3-days-hills",
       "board_slug": "europe",
