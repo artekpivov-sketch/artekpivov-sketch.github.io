@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-16T17:21:38Z",
+  "generated_at": "2026-12-17T13:19:33Z",
   "guides": [
+    {
+      "id": "singapore-3-days",
+      "board_slug": "city-tours",
+      "destination": "Singapore Gardens",
+      "title": "Singapore in 72 Hours: Gardens by the Bay, Marina Bay & Hawker Food",
+      "description": "A practical route through Singapore Gardens covering Singapore 3 day itinerary, Gardens by the Bay tickets, and Marina Bay Sands, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-17T13:19:33Z",
+      "word_count": 453,
+      "photo_credit": "cheongcs / Pixabay",
+      "pin_path": "assets/pins/singapore-3-days.jpg",
+      "pin_bytes": 417243
+    },
+    {
+      "id": "seville-alcazar-tips",
+      "board_slug": "city-tours",
+      "destination": "Seville Spain",
+      "title": "Real Alcazar Seville: The Booking Trick Tourists Always Miss",
+      "description": "A practical route through Seville Spain covering Real Alcazar Seville tickets, Seville 2 day itinerary, and Andalusia Spain guide, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-17T13:19:33Z",
+      "word_count": 451,
+      "photo_credit": "Alcantrez / Pixabay",
+      "pin_path": "assets/pins/seville-alcazar-tips.jpg",
+      "pin_bytes": 390224
+    },
+    {
+      "id": "dubai-desert-guide",
+      "board_slug": "city-tours",
+      "destination": "Dubai Skyline",
+      "title": "Dubai in 4 Days: Burj Khalifa Timing, Desert Safari & Hidden Costs",
+      "description": "A practical route through Dubai Skyline covering Dubai 4 day itinerary, Burj Khalifa At the Top, and Dubai desert safari tips, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-17T13:19:32Z",
+      "word_count": 455,
+      "photo_credit": "Flensshot / Pixabay",
+      "pin_path": "assets/pins/dubai-desert-guide.jpg",
+      "pin_bytes": 249589
+    },
+    {
+      "id": "paris-seine-cruise",
+      "board_slug": "city-tours",
+      "destination": "Seine River Paris",
+      "title": "Best Time for a Seine River Cruise (And Which Boats to Skip)",
+      "description": "A practical route through Seine River Paris covering Seine river cruise Paris, sunset cruise Eiffel Tower, and Paris night tours, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-17T13:19:31Z",
+      "word_count": 454,
+      "photo_credit": "MARTINOPHUC / Pixabay",
+      "pin_path": "assets/pins/paris-seine-cruise.jpg",
+      "pin_bytes": 351090
+    },
+    {
+      "id": "nyc-4-days-smart",
+      "board_slug": "city-tours",
+      "destination": "Manhattan Skyline",
+      "title": "4 Days in New York Without Waiting 2 Hours at Every Line",
+      "description": "A practical route through Manhattan Skyline covering NYC 4 day itinerary, New York pass worth it, and Manhattan attractions, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-17T13:19:31Z",
+      "word_count": 451,
+      "photo_credit": "wiggijo / Pixabay",
+      "pin_path": "assets/pins/nyc-4-days-smart.jpg",
+      "pin_bytes": 414080
+    },
     {
       "id": "rome-pass-vs-tickets",
       "board_slug": "city-tours",
