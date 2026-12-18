@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-17T13:19:33Z",
+  "generated_at": "2026-12-18T12:56:05Z",
   "guides": [
+    {
+      "id": "anti-theft-europe",
+      "board_slug": "travel-tips",
+      "destination": "European Street",
+      "title": "7 Pickpocket Tricks in Europe (And the Cheap Gear That Stops Them)",
+      "description": "A practical guide to avoid pickpockets Europe, anti theft travel tips, and Paris Barcelona safety with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-18T12:56:05Z",
+      "word_count": 396,
+      "photo_credit": "8moments / Pixabay",
+      "pin_path": "assets/pins/anti-theft-europe.jpg",
+      "pin_bytes": 271672
+    },
+    {
+      "id": "airport-roaming-scam",
+      "board_slug": "travel-tips",
+      "destination": "Smartphone Map",
+      "title": "Stop Paying $12/Day for Airport Roaming: Switch to This 3-Minute Setup",
+      "description": "A practical guide to international roaming alternative, travel eSIM 2027, and Airalo review with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-18T12:56:04Z",
+      "word_count": 392,
+      "photo_credit": "AnaBanana413 / Pixabay",
+      "pin_path": "assets/pins/airport-roaming-scam.jpg",
+      "pin_bytes": 224042
+    },
+    {
+      "id": "las-vegas-show-pass",
+      "board_slug": "city-tours",
+      "destination": "Las Vegas Strip",
+      "title": "Las Vegas on a Smart Budget: Observation Wheels, Shows & Grand Canyon",
+      "description": "A practical route through Las Vegas Strip covering Las Vegas Go City pass, Grand Canyon day trip, and Vegas itinerary 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-18T12:56:03Z",
+      "word_count": 456,
+      "photo_credit": "Michelle-Maria / Pixabay",
+      "pin_path": "assets/pins/las-vegas-show-pass.jpg",
+      "pin_bytes": 290140
+    },
+    {
+      "id": "bangkok-3-days-easy",
+      "board_slug": "city-tours",
+      "destination": "Bangkok Temple",
+      "title": "Bangkok for First-Timers: Grand Palace, Boat Taxis & Night Markets",
+      "description": "A practical route through Bangkok Temple covering Bangkok 3 day itinerary, Grand Palace dress code, and Chao Phraya boat, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-18T12:56:03Z",
+      "word_count": 451,
+      "photo_credit": "Engin_Akyurt / Pixabay",
+      "pin_path": "assets/pins/bangkok-3-days-easy.jpg",
+      "pin_bytes": 332659
+    },
+    {
+      "id": "athens-acropolis-hack",
+      "board_slug": "city-tours",
+      "destination": "Acropolis Athens",
+      "title": "Visiting the Acropolis in 2027: Exact Hour to Beat the Heat & Crowds",
+      "description": "A practical route through Acropolis Athens covering Acropolis timed entry, Athens 2 day itinerary, and Parthenon tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-18T12:56:02Z",
+      "word_count": 447,
+      "photo_credit": "Anestiev / Pixabay",
+      "pin_path": "assets/pins/athens-acropolis-hack.jpg",
+      "pin_bytes": 367520
+    },
     {
       "id": "singapore-3-days",
       "board_slug": "city-tours",
