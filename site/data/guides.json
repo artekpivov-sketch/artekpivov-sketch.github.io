@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-18T12:56:05Z",
+  "generated_at": "2026-12-19T12:24:34Z",
   "guides": [
+    {
+      "id": "travel-apps-2027",
+      "board_slug": "travel-tips",
+      "destination": "City Map",
+      "title": "9 Free Travel Apps That Replace Expensive Tour Guides in 2027",
+      "description": "A practical guide to best travel apps 2027, offline maps Europe, and train booking apps with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-19T12:24:34Z",
+      "word_count": 396,
+      "photo_credit": "MAILAI / Pixabay",
+      "pin_path": "assets/pins/travel-apps-2027.jpg",
+      "pin_bytes": 215407
+    },
+    {
+      "id": "esim-setup-mistakes",
+      "board_slug": "travel-tips",
+      "destination": "Travel Phone",
+      "title": "Don't Turn Off Your Primary SIM Wrong: 4 eSIM Mistakes That Cost Money",
+      "description": "A practical guide to how to install Airalo eSIM, dual SIM travel settings, and avoid roaming charges with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-19T12:24:33Z",
+      "word_count": 400,
+      "photo_credit": "BKjaev / Pixabay",
+      "pin_path": "assets/pins/esim-setup-mistakes.jpg",
+      "pin_bytes": 189539
+    },
+    {
+      "id": "long-flight-survival",
+      "board_slug": "travel-tips",
+      "destination": "Airplane Cabin",
+      "title": "11 Things Frequent Flyers Always Do Before a 9-Hour Flight",
+      "description": "A practical guide to long haul flight tips, economy flight comfort, and jet lag hacks with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-19T12:24:32Z",
+      "word_count": 396,
+      "photo_credit": "Javaistan / Pixabay",
+      "pin_path": "assets/pins/long-flight-survival.jpg",
+      "pin_bytes": 133997
+    },
+    {
+      "id": "hotel-booking-tricks",
+      "board_slug": "travel-tips",
+      "destination": "Boutique Hotel",
+      "title": "5 Mistakes That Make You Overpay for Hotels in Europe & Japan",
+      "description": "A practical guide to save money on hotels, best time to book Europe hotels, and travel planning hacks 2027 with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-19T12:24:32Z",
+      "word_count": 404,
+      "photo_credit": "hardik4mail / Pixabay",
+      "pin_path": "assets/pins/hotel-booking-tricks.jpg",
+      "pin_bytes": 295580
+    },
+    {
+      "id": "carry-on-only-winter",
+      "board_slug": "travel-tips",
+      "destination": "Suitcase Packing",
+      "title": "How to Pack 10 Days of Winter Outfits Into One Personal Item",
+      "description": "A practical guide to winter packing list carry on, Europe winter packing, and capsule travel wardrobe 2027 with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-19T12:24:31Z",
+      "word_count": 400,
+      "photo_credit": "RuslanSikunov / Pixabay",
+      "pin_path": "assets/pins/carry-on-only-winter.jpg",
+      "pin_bytes": 204661
+    },
     {
       "id": "anti-theft-europe",
       "board_slug": "travel-tips",
