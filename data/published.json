@@ -59,6 +59,12 @@
     "photo_credit": "frank2016wang / Pixabay",
     "word_count": 445
   },
+  "bologna-food-2-days": {
+    "published_at": "2026-12-20T12:30:49Z",
+    "description": "A practical route through Bologna Italy covering Bologna itinerary, Emilia Romagna food tour, and Bologna weekend trip, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "Marion_22 / Pixabay",
+    "word_count": 447
+  },
   "budapest-thermal-bath": {
     "published_at": "2026-12-16T17:21:35Z",
     "description": "A practical route through Budapest Parliament covering Budapest itinerary, Szechenyi thermal bath, and Danube river cruise, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -395,6 +401,12 @@
     "photo_credit": "annietyli / Pixabay",
     "word_count": 445
   },
+  "puglia-road-trip": {
+    "published_at": "2026-12-20T12:30:51Z",
+    "description": "A practical route through Alberobello Puglia covering Puglia itinerary, Alberobello guide, and Polignano a Mare, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "cy125it / Pixabay",
+    "word_count": 443
+  },
   "rome-5-days": {
     "published_at": "2026-12-02T10:59:46Z",
     "description": "A practical route through Rome covering Colosseum, Roman Forum, and Trastevere, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -467,6 +479,12 @@
     "photo_credit": "cheongcs / Pixabay",
     "word_count": 453
   },
+  "solo-travel-safety": {
+    "published_at": "2026-12-20T12:30:48Z",
+    "description": "A practical guide to international solo travel checklist, first trip abroad tips, and travel insurance eSIM with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+    "photo_credit": "denfran / Pixabay",
+    "word_count": 398
+  },
   "swiss-alps-train": {
     "published_at": "2026-12-02T17:50:15Z",
     "description": "A practical route through Swiss Alps covering Interlaken, Jungfrau, and Glacier Express, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -521,10 +539,22 @@
     "photo_credit": "MartinaFliegerova / Pixabay",
     "word_count": 449
   },
+  "verona-lake-garda": {
+    "published_at": "2026-12-20T12:30:50Z",
+    "description": "A practical route through Verona Italy covering Verona itinerary, Lake Garda day trip, and Arena di Verona tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "pcdazero / Pixabay",
+    "word_count": 449
+  },
   "vienna-3-days": {
     "published_at": "2026-12-09T11:51:59Z",
     "description": "A practical route through Vienna Austria covering Vienna itinerary, Schonbrunn Palace tickets, and Belvedere Museum, plus where to stay, what to eat, and which tickets to book ahead.",
     "photo_credit": "8moments / Pixabay",
     "word_count": 443
+  },
+  "weekend-city-budget": {
+    "published_at": "2026-12-20T12:30:49Z",
+    "description": "A practical guide to 48 hour city break tips, weekend travel budget, and Go City pass guide with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+    "photo_credit": "dnovac / Pixabay",
+    "word_count": 400
   }
 }

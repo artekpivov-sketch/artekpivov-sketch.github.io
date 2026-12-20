@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-19T12:24:34Z",
+  "generated_at": "2026-12-20T12:30:51Z",
   "guides": [
+    {
+      "id": "puglia-road-trip",
+      "board_slug": "italy",
+      "destination": "Alberobello Puglia",
+      "title": "Puglia in 5 Days: Trulli Houses, Coastal Caves & Olive Groves",
+      "description": "A practical route through Alberobello Puglia covering Puglia itinerary, Alberobello guide, and Polignano a Mare, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-20T12:30:51Z",
+      "word_count": 443,
+      "photo_credit": "cy125it / Pixabay",
+      "pin_path": "assets/pins/puglia-road-trip.jpg",
+      "pin_bytes": 479377
+    },
+    {
+      "id": "verona-lake-garda",
+      "board_slug": "italy",
+      "destination": "Verona Italy",
+      "title": "Verona & Lake Garda: 3-Day Northern Italy Route Without Crowds",
+      "description": "A practical route through Verona Italy covering Verona itinerary, Lake Garda day trip, and Arena di Verona tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-20T12:30:50Z",
+      "word_count": 449,
+      "photo_credit": "pcdazero / Pixabay",
+      "pin_path": "assets/pins/verona-lake-garda.jpg",
+      "pin_bytes": 442798
+    },
+    {
+      "id": "weekend-city-budget",
+      "board_slug": "travel-tips",
+      "destination": "Coffee Terrace",
+      "title": "The 48-Hour City Break Formula: See Twice as Much for 30% Less",
+      "description": "A practical guide to 48 hour city break tips, weekend travel budget, and Go City pass guide with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-20T12:30:49Z",
+      "word_count": 400,
+      "photo_credit": "dnovac / Pixabay",
+      "pin_path": "assets/pins/weekend-city-budget.jpg",
+      "pin_bytes": 377085
+    },
+    {
+      "id": "bologna-food-2-days",
+      "board_slug": "italy",
+      "destination": "Bologna Italy",
+      "title": "Bologna in 48 Hours: Italy's Most Underrated Food Capital",
+      "description": "A practical route through Bologna Italy covering Bologna itinerary, Emilia Romagna food tour, and Bologna weekend trip, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-20T12:30:49Z",
+      "word_count": 447,
+      "photo_credit": "Marion_22 / Pixabay",
+      "pin_path": "assets/pins/bologna-food-2-days.jpg",
+      "pin_bytes": 286394
+    },
+    {
+      "id": "solo-travel-safety",
+      "board_slug": "travel-tips",
+      "destination": "Mountain View",
+      "title": "First International Solo Trip Checklist: Documents, Money & Safety",
+      "description": "A practical guide to international solo travel checklist, first trip abroad tips, and travel insurance eSIM with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-20T12:30:48Z",
+      "word_count": 398,
+      "photo_credit": "denfran / Pixabay",
+      "pin_path": "assets/pins/solo-travel-safety.jpg",
+      "pin_bytes": 308035
+    },
     {
       "id": "travel-apps-2027",
       "board_slug": "travel-tips",

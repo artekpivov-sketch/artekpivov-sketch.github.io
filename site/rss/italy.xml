@@ -5,10 +5,40 @@
     <link>https://artekpivov-sketch.github.io/index.html#board-italy</link>
     <description>New Italy travel routes, day-by-day guides, and practical tips.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:24:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:30:51 GMT</lastBuildDate>
     <generator>Roam &amp; Reason static travel feed builder</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>1440</ttl>
+    <item>
+      <title>Puglia in 5 Days: Trulli Houses, Coastal Caves &amp; Olive Groves</title>
+      <description>A practical route through Alberobello Puglia covering Puglia itinerary, Alberobello guide, and Polignano a Mare, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/puglia-road-trip.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/puglia-road-trip.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:30:51 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/puglia-road-trip.jpg" type="image/jpeg" length="479377" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/puglia-road-trip.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Verona &amp; Lake Garda: 3-Day Northern Italy Route Without Crowds</title>
+      <description>A practical route through Verona Italy covering Verona itinerary, Lake Garda day trip, and Arena di Verona tickets, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/verona-lake-garda.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/verona-lake-garda.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:30:50 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/verona-lake-garda.jpg" type="image/jpeg" length="442798" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/verona-lake-garda.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Bologna in 48 Hours: Italy's Most Underrated Food Capital</title>
+      <description>A practical route through Bologna Italy covering Bologna itinerary, Emilia Romagna food tour, and Bologna weekend trip, plus where to stay, what to eat, and which tickets to book ahead.</description>
+      <link>https://artekpivov-sketch.github.io/guides/bologna-food-2-days.html</link>
+      <guid isPermaLink="true">https://artekpivov-sketch.github.io/guides/bologna-food-2-days.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:30:49 GMT</pubDate>
+      <category>Italy</category>
+      <enclosure url="https://artekpivov-sketch.github.io/assets/pins/bologna-food-2-days.jpg" type="image/jpeg" length="286394" />
+      <media:content url="https://artekpivov-sketch.github.io/assets/pins/bologna-food-2-days.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>Italy by Train: The 15-Minute Rule That Saves You Hundreds</title>
       <description>A practical route through Italian Train covering Italy train travel tips, Trenitalia Italo guide, and Rome to Florence train, plus where to stay, what to eat, and which tickets to book ahead.</description>
