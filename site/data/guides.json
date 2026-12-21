@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-20T12:30:51Z",
+  "generated_at": "2026-12-21T15:39:43Z",
   "guides": [
+    {
+      "id": "sardinia-beaches-2027",
+      "board_slug": "italy",
+      "destination": "Sardinia Beach",
+      "title": "Sardinia in 6 Days: Best Turquoise Coves & Coastal Drives",
+      "description": "A practical route through Sardinia Beach covering Sardinia itinerary 2027, Costa Smeralda beaches, and Italy summer island, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-21T15:39:43Z",
+      "word_count": 447,
+      "photo_credit": "Giglio_di_mare / Pixabay",
+      "pin_path": "assets/pins/sardinia-beaches-2027.jpg",
+      "pin_bytes": 386009
+    },
+    {
+      "id": "rome-best-day-trips",
+      "board_slug": "italy",
+      "destination": "Tivoli Italy",
+      "title": "5 Best Day Trips from Rome Under 90 Minutes by Train",
+      "description": "A practical route through Tivoli Italy covering day trips from Rome, Tivoli Villa dEste, and Orvieto train, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-21T15:39:41Z",
+      "word_count": 447,
+      "photo_credit": "MARTINOPHUC / Pixabay",
+      "pin_path": "assets/pins/rome-best-day-trips.jpg",
+      "pin_bytes": 408651
+    },
+    {
+      "id": "sorrento-base-tips",
+      "board_slug": "italy",
+      "destination": "Sorrento Coast",
+      "title": "Why Staying in Sorrento Beats Positano (Save 40% on Amalfi)",
+      "description": "A practical route through Sorrento Coast covering Sorrento vs Positano, Amalfi Coast base, and Capri ferry Sorrento, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-21T15:39:40Z",
+      "word_count": 447,
+      "photo_credit": "Domy74 / Pixabay",
+      "pin_path": "assets/pins/sorrento-base-tips.jpg",
+      "pin_bytes": 231802
+    },
+    {
+      "id": "genoa-portofino-day",
+      "board_slug": "italy",
+      "destination": "Portofino Italy",
+      "title": "Genoa to Portofino: The 1-Day Ligurian Coast Strategy",
+      "description": "A practical route through Portofino Italy covering Portofino day trip, Genoa itinerary, and Italian Riviera train, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-21T15:39:40Z",
+      "word_count": 445,
+      "photo_credit": "667037 / Pixabay",
+      "pin_path": "assets/pins/genoa-portofino-day.jpg",
+      "pin_bytes": 357008
+    },
+    {
+      "id": "matera-cave-city",
+      "board_slug": "italy",
+      "destination": "Matera Italy",
+      "title": "Matera 2-Day Guide: Sleeping in 9,000-Year-Old Cave Hotels",
+      "description": "A practical route through Matera Italy covering Matera itinerary, Sassi di Matera, and unique places Italy, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-21T15:39:38Z",
+      "word_count": 445,
+      "photo_credit": "pcdazero / Pixabay",
+      "pin_path": "assets/pins/matera-cave-city.jpg",
+      "pin_bytes": 433549
+    },
     {
       "id": "puglia-road-trip",
       "board_slug": "italy",
