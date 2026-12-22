@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-21T15:39:43Z",
+  "generated_at": "2026-12-22T14:14:36Z",
   "guides": [
+    {
+      "id": "takayama-alps-2-days",
+      "board_slug": "japan",
+      "destination": "Takayama Japan",
+      "title": "Takayama in 2 Days: Edo Streets, Morning Markets & Hida Beef",
+      "description": "A practical route through Takayama Japan covering Takayama itinerary, Japanese Alps trip, and Nagoya to Takayama, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-22T14:14:36Z",
+      "word_count": 445,
+      "photo_credit": "DeltaWorks / Pixabay",
+      "pin_path": "assets/pins/takayama-alps-2-days.jpg",
+      "pin_bytes": 369012
+    },
+    {
+      "id": "fukuoka-food-weekend",
+      "board_slug": "japan",
+      "destination": "Fukuoka Japan",
+      "title": "Fukuoka in 48 Hours: Street Food Stalls (Yatai) & Coastal Shrines",
+      "description": "A practical route through Fukuoka Japan covering Fukuoka itinerary, Hakata ramen guide, and Kyushu travel 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-22T14:14:36Z",
+      "word_count": 445,
+      "photo_credit": "betty55 / Pixabay",
+      "pin_path": "assets/pins/fukuoka-food-weekend.jpg",
+      "pin_bytes": 244186
+    },
+    {
+      "id": "nikko-autumn-route",
+      "board_slug": "japan",
+      "destination": "Nikko Japan",
+      "title": "Nikko Day Trip Guide: Gold Shrines, Waterfalls & Mountain Air",
+      "description": "A practical route through Nikko Japan covering Nikko itinerary from Tokyo, Toshogu Shrine tickets, and Japan heritage sites, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-22T14:14:35Z",
+      "word_count": 449,
+      "photo_credit": "JJAkikawa / Pixabay",
+      "pin_path": "assets/pins/nikko-autumn-route.jpg",
+      "pin_bytes": 393179
+    },
+    {
+      "id": "sapporo-winter-guide",
+      "board_slug": "japan",
+      "destination": "Sapporo Japan",
+      "title": "Sapporo in Winter: Snow Festival, Ramen Alleys & Hot Springs",
+      "description": "A practical route through Sapporo Japan covering Sapporo itinerary, Hokkaido winter trip, and Sapporo Snow Festival, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-22T14:14:34Z",
+      "word_count": 445,
+      "photo_credit": "cegoh / Pixabay",
+      "pin_path": "assets/pins/sapporo-winter-guide.jpg",
+      "pin_bytes": 395375
+    },
+    {
+      "id": "kamakura-enoshima-day",
+      "board_slug": "japan",
+      "destination": "Kamakura Japan",
+      "title": "Kamakura & Enoshima: The Best Beach-and-Temple Day Trip from Tokyo",
+      "description": "A practical route through Kamakura Japan covering Kamakura day trip, Great Buddha Japan, and Enoshima Island, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-22T14:14:34Z",
+      "word_count": 445,
+      "photo_credit": "patrik671 / Pixabay",
+      "pin_path": "assets/pins/kamakura-enoshima-day.jpg",
+      "pin_bytes": 364064
+    },
     {
       "id": "sardinia-beaches-2027",
       "board_slug": "italy",
