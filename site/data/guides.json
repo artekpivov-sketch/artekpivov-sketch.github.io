@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-22T14:14:36Z",
+  "generated_at": "2026-12-23T13:57:44Z",
   "guides": [
+    {
+      "id": "copenhagen-3-days",
+      "board_slug": "europe",
+      "destination": "Copenhagen Canal",
+      "title": "Copenhagen on a Smart Budget: Canals, Nyhavn & Danish Bakeries",
+      "description": "A practical route through Copenhagen Canal covering Copenhagen itinerary, Nyhavn guide, and Tivoli Gardens tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-23T13:57:44Z",
+      "word_count": 443,
+      "photo_credit": "varsbergsrolands / Pixabay",
+      "pin_path": "assets/pins/copenhagen-3-days.jpg",
+      "pin_bytes": 363948
+    },
+    {
+      "id": "porto-3-days-guide",
+      "board_slug": "europe",
+      "destination": "Porto Portugal",
+      "title": "Porto in 3 Days: Azulejo Tiles, Port Cellars & Douro Views",
+      "description": "A practical route through Porto Portugal covering Porto 3 day itinerary, Douro Valley day trip, and Portugal city break 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-23T13:57:43Z",
+      "word_count": 453,
+      "photo_credit": "FreeToUseSounds / Pixabay",
+      "pin_path": "assets/pins/porto-3-days-guide.jpg",
+      "pin_bytes": 351922
+    },
+    {
+      "id": "japan-wifi-vs-esim",
+      "board_slug": "japan",
+      "destination": "Tokyo Station",
+      "title": "Pocket Wi-Fi vs eSIM in Japan: Which Actually Works Better in 2027",
+      "description": "A practical route through Tokyo Station covering pocket wifi vs eSIM Japan, Airalo Japan review, and Tokyo internet guide, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-23T13:57:43Z",
+      "word_count": 451,
+      "photo_credit": "baroparo / Pixabay",
+      "pin_path": "assets/pins/japan-wifi-vs-esim.jpg",
+      "pin_bytes": 305231
+    },
+    {
+      "id": "okinawa-island-guide",
+      "board_slug": "japan",
+      "destination": "Okinawa Beach",
+      "title": "Okinawa 5-Day Island Escape: Snorkeling, Castles & Local Food",
+      "description": "A practical route through Okinawa Beach covering Okinawa itinerary, Japan tropical island, and Naha travel guide, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-23T13:57:42Z",
+      "word_count": 445,
+      "photo_credit": "simgeunsoo0 / Pixabay",
+      "pin_path": "assets/pins/okinawa-island-guide.jpg",
+      "pin_bytes": 232473
+    },
+    {
+      "id": "kobe-osaka-combo",
+      "board_slug": "japan",
+      "destination": "Kobe Japan",
+      "title": "Osaka to Kobe in Half a Day: Harbor Views, Beef & Sake Breweries",
+      "description": "A practical route through Kobe Japan covering Kobe day trip from Osaka, Nada sake district, and Kansai travel guide, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-23T13:57:42Z",
+      "word_count": 451,
+      "photo_credit": "cplz99atcsnilyk / Pixabay",
+      "pin_path": "assets/pins/kobe-osaka-combo.jpg",
+      "pin_bytes": 387178
+    },
     {
       "id": "takayama-alps-2-days",
       "board_slug": "japan",
