@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-23T13:57:44Z",
+  "generated_at": "2026-12-24T14:00:17Z",
   "guides": [
+    {
+      "id": "stockholm-archipelago",
+      "board_slug": "europe",
+      "destination": "Stockholm Sweden",
+      "title": "Stockholm in 3 Days: Old Town, Vasa Museum & Island Ferries",
+      "description": "A practical route through Stockholm Sweden covering Stockholm itinerary, Gamla Stan guide, and Sweden travel 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-24T14:00:17Z",
+      "word_count": 445,
+      "photo_credit": "helituov / Pixabay",
+      "pin_path": "assets/pins/stockholm-archipelago.jpg",
+      "pin_bytes": 481414
+    },
+    {
+      "id": "krakow-3-days-budget",
+      "board_slug": "europe",
+      "destination": "Krakow Old Town",
+      "title": "Krakow in 3 Days: Best Affordable City Break in Europe for 2027",
+      "description": "A practical route through Krakow Old Town covering Krakow itinerary, cheap Europe weekend, and Wawel Castle tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-24T14:00:17Z",
+      "word_count": 448,
+      "photo_credit": "JerzyGórecki / Pixabay",
+      "pin_path": "assets/pins/krakow-3-days-budget.jpg",
+      "pin_bytes": 303507
+    },
+    {
+      "id": "dubrovnik-split-route",
+      "board_slug": "europe",
+      "destination": "Dubrovnik Walls",
+      "title": "Split to Dubrovnik: The Ultimate 6-Day Croatia Coastal Route",
+      "description": "A practical route through Dubrovnik Walls covering Croatia itinerary 2027, Dubrovnik city walls, and Split island hopping, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-24T14:00:16Z",
+      "word_count": 447,
+      "photo_credit": "ravisimo / Pixabay",
+      "pin_path": "assets/pins/dubrovnik-split-route.jpg",
+      "pin_bytes": 409222
+    },
+    {
+      "id": "nice-french-riviera",
+      "board_slug": "europe",
+      "destination": "Nice France",
+      "title": "Nice & French Riviera in 4 Days: Monaco, Eze & Coastal Trains",
+      "description": "A practical route through Nice France covering French Riviera itinerary, Nice 4 day guide, and Eze village trip, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-24T14:00:15Z",
+      "word_count": 449,
+      "photo_credit": "12019 / Pixabay",
+      "pin_path": "assets/pins/nice-french-riviera.jpg",
+      "pin_bytes": 345756
+    },
+    {
+      "id": "bruges-ghent-weekend",
+      "board_slug": "europe",
+      "destination": "Bruges Belgium",
+      "title": "Bruges vs Ghent: Why You Should Visit Both in One Weekend",
+      "description": "A practical route through Bruges Belgium covering Bruges day trip, Ghent itinerary, and Belgium train route, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-24T14:00:15Z",
+      "word_count": 445,
+      "photo_credit": "dimitrisvetsikas1969 / Pixabay",
+      "pin_path": "assets/pins/bruges-ghent-weekend.jpg",
+      "pin_bytes": 265377
+    },
     {
       "id": "copenhagen-3-days",
       "board_slug": "europe",
