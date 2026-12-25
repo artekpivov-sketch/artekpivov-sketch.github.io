@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-24T14:00:17Z",
+  "generated_at": "2026-12-25T13:58:17Z",
   "guides": [
+    {
+      "id": "alcatraz-san-francisco",
+      "board_slug": "city-tours",
+      "destination": "San Francisco Bay",
+      "title": "Alcatraz & San Francisco in 3 Days: Booking Window You Can't Miss",
+      "description": "A practical route through San Francisco Bay covering Alcatraz tickets booking, San Francisco itinerary, and Golden Gate views, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-25T13:58:17Z",
+      "word_count": 450,
+      "photo_credit": "r-q / Pixabay",
+      "pin_path": "assets/pins/alcatraz-san-francisco.jpg",
+      "pin_bytes": 280570
+    },
+    {
+      "id": "windsor-stonehenge-bath",
+      "board_slug": "city-tours",
+      "destination": "Stonehenge UK",
+      "title": "London to Windsor, Stonehenge & Bath: Is a 1-Day Tour Worth It?",
+      "description": "A practical route through Stonehenge UK covering Stonehenge Bath day trip, Windsor Castle tickets, and London tours 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-25T13:58:16Z",
+      "word_count": 449,
+      "photo_credit": "eduardovieiraphoto / Pixabay",
+      "pin_path": "assets/pins/windsor-stonehenge-bath.jpg",
+      "pin_bytes": 305579
+    },
+    {
+      "id": "statue-of-liberty-tips",
+      "board_slug": "city-tours",
+      "destination": "New York Harbor",
+      "title": "Statue of Liberty & Ellis Island: Crown Tickets vs Pedestal Guide",
+      "description": "A practical route through New York Harbor covering Statue of Liberty tickets, Ellis Island ferry, and NYC sightseeing tips, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-25T13:58:16Z",
+      "word_count": 452,
+      "photo_credit": "peppeteti / Pixabay",
+      "pin_path": "assets/pins/statue-of-liberty-tips.jpg",
+      "pin_bytes": 217620
+    },
+    {
+      "id": "versailles-day-hack",
+      "board_slug": "city-tours",
+      "destination": "Versailles Palace",
+      "title": "Palace of Versailles in One Day: Ticket Trick & Garden Route",
+      "description": "A practical route through Versailles Palace covering Versailles timed entry, Hall of Mirrors tips, and Paris day trip guide, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-25T13:58:15Z",
+      "word_count": 451,
+      "photo_credit": "KirillProduction / Pixabay",
+      "pin_path": "assets/pins/versailles-day-hack.jpg",
+      "pin_bytes": 243293
+    },
+    {
+      "id": "munich-neuschwanstein",
+      "board_slug": "europe",
+      "destination": "Neuschwanstein Castle",
+      "title": "Munich & Neuschwanstein Castle: Exact Timing to Avoid Tour Buses",
+      "description": "A practical route through Neuschwanstein Castle covering Neuschwanstein Castle tickets, Munich 3 day itinerary, and Bavaria trip, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-25T13:58:15Z",
+      "word_count": 447,
+      "photo_credit": "spinheike / Pixabay",
+      "pin_path": "assets/pins/munich-neuschwanstein.jpg",
+      "pin_bytes": 418318
+    },
     {
       "id": "stockholm-archipelago",
       "board_slug": "europe",

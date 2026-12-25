@@ -5,6 +5,12 @@
     "photo_credit": "AnaBanana413 / Pixabay",
     "word_count": 392
   },
+  "alcatraz-san-francisco": {
+    "published_at": "2026-12-25T13:58:17Z",
+    "description": "A practical route through San Francisco Bay covering Alcatraz tickets booking, San Francisco itinerary, and Golden Gate views, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "r-q / Pixabay",
+    "word_count": 450
+  },
   "amalfi-coast-4-days": {
     "published_at": "2026-12-03T13:02:18Z",
     "description": "A practical route through Amalfi Coast covering Amalfi Coast itinerary, Positano travel guide, and Capri boat tour, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -389,6 +395,12 @@
     "photo_credit": "oadtz / Pixabay",
     "word_count": 445
   },
+  "munich-neuschwanstein": {
+    "published_at": "2026-12-25T13:58:15Z",
+    "description": "A practical route through Neuschwanstein Castle covering Neuschwanstein Castle tickets, Munich 3 day itinerary, and Bavaria trip, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "spinheike / Pixabay",
+    "word_count": 447
+  },
   "naples-pompeii-trip": {
     "published_at": "2026-12-04T06:43:22Z",
     "description": "A practical route through Pompeii Italy covering Pompeii tickets, Naples day trip, and Mount Vesuvius tour, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -593,6 +605,12 @@
     "photo_credit": "Domy74 / Pixabay",
     "word_count": 447
   },
+  "statue-of-liberty-tips": {
+    "published_at": "2026-12-25T13:58:16Z",
+    "description": "A practical route through New York Harbor covering Statue of Liberty tickets, Ellis Island ferry, and NYC sightseeing tips, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "peppeteti / Pixabay",
+    "word_count": 452
+  },
   "stockholm-archipelago": {
     "published_at": "2026-12-24T14:00:17Z",
     "description": "A practical route through Stockholm Sweden covering Stockholm itinerary, Gamla Stan guide, and Sweden travel 2027, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -665,6 +683,12 @@
     "photo_credit": "pcdazero / Pixabay",
     "word_count": 449
   },
+  "versailles-day-hack": {
+    "published_at": "2026-12-25T13:58:15Z",
+    "description": "A practical route through Versailles Palace covering Versailles timed entry, Hall of Mirrors tips, and Paris day trip guide, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "KirillProduction / Pixabay",
+    "word_count": 451
+  },
   "vienna-3-days": {
     "published_at": "2026-12-09T11:51:59Z",
     "description": "A practical route through Vienna Austria covering Vienna itinerary, Schonbrunn Palace tickets, and Belvedere Museum, plus where to stay, what to eat, and which tickets to book ahead.",
@@ -676,5 +700,11 @@
     "description": "A practical guide to 48 hour city break tips, weekend travel budget, and Go City pass guide with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
     "photo_credit": "dnovac / Pixabay",
     "word_count": 400
+  },
+  "windsor-stonehenge-bath": {
+    "published_at": "2026-12-25T13:58:16Z",
+    "description": "A practical route through Stonehenge UK covering Stonehenge Bath day trip, Windsor Castle tickets, and London tours 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+    "photo_credit": "eduardovieiraphoto / Pixabay",
+    "word_count": 449
   }
 }
