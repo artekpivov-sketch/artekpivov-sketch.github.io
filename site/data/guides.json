@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-25T13:58:17Z",
+  "generated_at": "2026-12-26T13:20:21Z",
   "guides": [
+    {
+      "id": "etias-europe-2027",
+      "board_slug": "travel-tips",
+      "destination": "Passport Airport",
+      "title": "Traveling to Europe in 2027? New Entry Rules & Passport Checklist",
+      "description": "A practical guide to Europe entry requirements 2027, passport validity Europe, and travel checklist with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-26T13:20:21Z",
+      "word_count": 394,
+      "photo_credit": "katyveldhorst / Pixabay",
+      "pin_path": "assets/pins/etias-europe-2027.jpg",
+      "pin_bytes": 267762
+    },
+    {
+      "id": "sydney-opera-4-days",
+      "board_slug": "city-tours",
+      "destination": "Sydney Harbor",
+      "title": "Sydney in 4 Days: Opera House, Bondi Walk & Blue Mountains",
+      "description": "A practical route through Sydney Harbor covering Sydney itinerary 2027, Blue Mountains day trip, and Australia travel guide, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-26T13:20:20Z",
+      "word_count": 449,
+      "photo_credit": "owendenge / Pixabay",
+      "pin_path": "assets/pins/sydney-opera-4-days.jpg",
+      "pin_bytes": 216952
+    },
+    {
+      "id": "abu-dhabi-day-trip",
+      "board_slug": "city-tours",
+      "destination": "Abu Dhabi Mosque",
+      "title": "Dubai to Abu Dhabi Day Trip: Grand Mosque & Louvre Timing Guide",
+      "description": "A practical route through Abu Dhabi Mosque covering Abu Dhabi day trip, Sheikh Zayed Mosque dress code, and Louvre Abu Dhabi, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-26T13:20:20Z",
+      "word_count": 456,
+      "photo_credit": "Olgaozik / Pixabay",
+      "pin_path": "assets/pins/abu-dhabi-day-trip.jpg",
+      "pin_bytes": 350838
+    },
+    {
+      "id": "toronto-3-days-pass",
+      "board_slug": "city-tours",
+      "destination": "Toronto Skyline",
+      "title": "Toronto in 3 Days: CN Tower, Niagara Day Trip & Food Markets",
+      "description": "A practical route through Toronto Skyline covering Toronto 3 day itinerary, Niagara Falls day trip, and CN Tower tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-26T13:20:19Z",
+      "word_count": 451,
+      "photo_credit": "12659751 / Pixabay",
+      "pin_path": "assets/pins/toronto-3-days-pass.jpg",
+      "pin_bytes": 309337
+    },
+    {
+      "id": "kuala-lumpur-48h",
+      "board_slug": "city-tours",
+      "destination": "Kuala Lumpur Towers",
+      "title": "Kuala Lumpur in 48 Hours: Petronas Towers, Batu Caves & Night Food",
+      "description": "A practical route through Kuala Lumpur Towers covering Kuala Lumpur itinerary, Petronas Towers tickets, and Malaysia stopover, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2026-12-26T13:20:19Z",
+      "word_count": 448,
+      "photo_credit": "sergeigussev / Pixabay",
+      "pin_path": "assets/pins/kuala-lumpur-48h.jpg",
+      "pin_bytes": 378056
+    },
     {
       "id": "alcatraz-san-francisco",
       "board_slug": "city-tours",
