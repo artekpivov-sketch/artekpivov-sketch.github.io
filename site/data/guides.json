@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-26T13:20:21Z",
+  "generated_at": "2026-12-27T13:30:04Z",
   "guides": [
+    {
+      "id": "packing-cubes-method",
+      "board_slug": "travel-tips",
+      "destination": "Travel Suitcase",
+      "title": "The 3-Cube Packing Method That Fits 12 Days in a 40L Backpack",
+      "description": "A practical guide to packing cubes guide, one bag travel tips, and minimalist packing list with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-27T13:30:04Z",
+      "word_count": 396,
+      "photo_credit": "Couleur / Pixabay",
+      "pin_path": "assets/pins/packing-cubes-method.jpg",
+      "pin_bytes": 265993
+    },
+    {
+      "id": "airport-security-speed",
+      "board_slug": "travel-tips",
+      "destination": "Airport Terminal",
+      "title": "7 Carry-On Items That Slow You Down at International Security",
+      "description": "A practical guide to airport security tips, carry on liquid rules 2027, and fast packing hacks with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-27T13:30:03Z",
+      "word_count": 398,
+      "photo_credit": "wal_172619 / Pixabay",
+      "pin_path": "assets/pins/airport-security-speed.jpg",
+      "pin_bytes": 154038
+    },
+    {
+      "id": "airline-seat-selection",
+      "board_slug": "travel-tips",
+      "destination": "Window Seat Airplane",
+      "title": "Best & Worst Seats on Long-Haul Flights (Don't Pay Extra for These)",
+      "description": "A practical guide to best economy plane seats, long haul flight hacks, and airline seat tips with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-27T13:30:03Z",
+      "word_count": 398,
+      "photo_credit": "Javaistan / Pixabay",
+      "pin_path": "assets/pins/airline-seat-selection.jpg",
+      "pin_bytes": 137031
+    },
+    {
+      "id": "offline-maps-hack",
+      "board_slug": "travel-tips",
+      "destination": "Navigation Phone",
+      "title": "How to Never Get Lost Abroad: 5-Minute Offline Maps + eSIM Setup",
+      "description": "A practical guide to Google Maps offline setup, travel navigation tips, and international data with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-27T13:30:02Z",
+      "word_count": 394,
+      "photo_credit": "DWNTKRS / Pixabay",
+      "pin_path": "assets/pins/offline-maps-hack.jpg",
+      "pin_bytes": 220423
+    },
+    {
+      "id": "currency-exchange-trap",
+      "board_slug": "travel-tips",
+      "destination": "Travel Wallet",
+      "title": "Stop Losing 8% at Airport ATMs: Smart Currency Rules Abroad",
+      "description": "A practical guide to travel money tips, avoid ATM fees Europe, and foreign currency hacks 2027 with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-27T13:30:02Z",
+      "word_count": 398,
+      "photo_credit": "StockSnap / Pixabay",
+      "pin_path": "assets/pins/currency-exchange-trap.jpg",
+      "pin_bytes": 379779
+    },
     {
       "id": "etias-europe-2027",
       "board_slug": "travel-tips",
