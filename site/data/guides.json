@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-27T13:30:04Z",
+  "generated_at": "2026-12-28T16:52:06Z",
   "guides": [
+    {
+      "id": "travel-insurance-mistakes",
+      "board_slug": "travel-tips",
+      "destination": "Airport Gate",
+      "title": "5 Travel Insurance Exclusions That Catch Tourists Off Guard",
+      "description": "A practical guide to travel insurance tips, international trip protection, and flight delay hacks with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-28T16:52:06Z",
+      "word_count": 394,
+      "photo_credit": "ClickerHappy / Pixabay",
+      "pin_path": "assets/pins/travel-insurance-mistakes.jpg",
+      "pin_bytes": 188838
+    },
+    {
+      "id": "last-minute-city-deals",
+      "board_slug": "travel-tips",
+      "destination": "City Street Sunset",
+      "title": "How to Book a Last-Minute Weekend Trip Without Overpaying",
+      "description": "A practical guide to last minute weekend trip, cheap city breaks 2027, and Go City savings with money-saving steps, a daily budget routine, and a simple pre-trip checklist.",
+      "published_at": "2026-12-28T16:52:06Z",
+      "word_count": 398,
+      "photo_credit": "25180929 / Pixabay",
+      "pin_path": "assets/pins/last-minute-city-deals.jpg",
+      "pin_bytes": 330541
+    },
     {
       "id": "packing-cubes-method",
       "board_slug": "travel-tips",
