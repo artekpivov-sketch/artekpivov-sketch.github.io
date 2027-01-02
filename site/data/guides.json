@@ -1,6 +1,102 @@
 {
-  "generated_at": "2027-01-01T15:04:44Z",
+  "generated_at": "2027-01-02T13:51:41Z",
   "guides": [
+    {
+      "id": "nagano-snow-monkeys",
+      "board_slug": "japan",
+      "destination": "Nagano Japan",
+      "title": "Nagano in Winter: Snow Monkeys, Zenko-ji Temple & Sake Tasting",
+      "description": "A practical route through Nagano Japan covering Nagano snow monkeys day trip, Jigokudani park, and winter Japan 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2027-01-02T13:51:41Z",
+      "word_count": 449,
+      "photo_credit": "Kanenori / Pixabay",
+      "pin_path": "assets/pins/nagano-snow-monkeys.jpg",
+      "pin_bytes": 484648
+    },
+    {
+      "id": "orvieto-day-trip-rome",
+      "board_slug": "italy",
+      "destination": "Orvieto Italy",
+      "title": "Orvieto in 6 Hours: Underground Tunnels, Cathedral & Cliffside Views",
+      "description": "A practical route through Orvieto Italy covering Orvieto day trip from Rome, Umbria train guide, and Italy hidden gems, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2027-01-02T13:51:40Z",
+      "word_count": 451,
+      "photo_credit": "mdm1979mdm / Pixabay",
+      "pin_path": "assets/pins/orvieto-day-trip-rome.jpg",
+      "pin_bytes": 470735
+    },
+    {
+      "id": "capri-without-crowds",
+      "board_slug": "italy",
+      "destination": "Capri Island",
+      "title": "Capri Day Trip Blueprint: Ferry Timing & Anacapri Shortcut",
+      "description": "A practical route through Capri Island covering Capri ferry tips, Blue Grotto timing, and Amalfi Coast day trip 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2027-01-02T13:51:40Z",
+      "word_count": 451,
+      "photo_credit": "C1superstar / Pixabay",
+      "pin_path": "assets/pins/capri-without-crowds.jpg",
+      "pin_bytes": 457373
+    },
+    {
+      "id": "trieste-cafe-coast",
+      "board_slug": "italy",
+      "destination": "Trieste Italy",
+      "title": "Trieste Weekend Guide: Adriatic Castles, Coffee Culture & Border Views",
+      "description": "A practical route through Trieste Italy covering Trieste itinerary, Miramare Castle tickets, and Northern Italy 2027, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2027-01-02T13:51:39Z",
+      "word_count": 445,
+      "photo_credit": "bogitw / Pixabay",
+      "pin_path": "assets/pins/trieste-cafe-coast.jpg",
+      "pin_bytes": 345777
+    },
+    {
+      "id": "ravenna-mosaics-day",
+      "board_slug": "italy",
+      "destination": "Ravenna Italy",
+      "title": "Ravenna in One Day: World's Best Mosaics Without Venice Crowds",
+      "description": "A practical route through Ravenna Italy covering Ravenna day trip from Bologna, Italy UNESCO sites, and mosaics tickets, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2027-01-02T13:51:38Z",
+      "word_count": 449,
+      "photo_credit": "frogfra / Pixabay",
+      "pin_path": "assets/pins/ravenna-mosaics-day.jpg",
+      "pin_bytes": 417712
+    },
+    {
+      "id": "assisi-umbria-route",
+      "board_slug": "italy",
+      "destination": "Assisi Italy",
+      "title": "Assisi & Perugia: 2-Day Umbria Train Route Better Than Tuscany",
+      "description": "A practical route through Assisi Italy covering Assisi itinerary, Umbria day trip, and Italy hill towns, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2027-01-02T13:51:38Z",
+      "word_count": 445,
+      "photo_credit": "AchiR / Pixabay",
+      "pin_path": "assets/pins/assisi-umbria-route.jpg",
+      "pin_bytes": 375036
+    },
+    {
+      "id": "turin-2-days-cafe",
+      "board_slug": "italy",
+      "destination": "Turin Italy",
+      "title": "Turin in 48 Hours: Royal Palaces, Historic Cafes & Zero Tourist Crowds",
+      "description": "A practical route through Turin Italy covering Turin itinerary, hidden Italy cities, and Piedmont weekend trip, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2027-01-02T13:51:37Z",
+      "word_count": 445,
+      "photo_credit": "SplitShire / Pixabay",
+      "pin_path": "assets/pins/turin-2-days-cafe.jpg",
+      "pin_bytes": 278142
+    },
+    {
+      "id": "lecce-baroque-south",
+      "board_slug": "italy",
+      "destination": "Lecce Italy",
+      "title": "Lecce 2-Day Guide: The Florence of the South Nobody Talks About",
+      "description": "A practical route through Lecce Italy covering Lecce itinerary, Salento Puglia trip, and baroque Italy, plus where to stay, what to eat, and which tickets to book ahead.",
+      "published_at": "2027-01-02T13:51:37Z",
+      "word_count": 443,
+      "photo_credit": "OpheliaCherryBlossom / Pixabay",
+      "pin_path": "assets/pins/lecce-baroque-south.jpg",
+      "pin_bytes": 376197
+    },
     {
       "id": "travel-insurance-mistakes",
       "board_slug": "travel-tips",
